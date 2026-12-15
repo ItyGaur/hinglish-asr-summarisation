@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "item": "13e5ffde44",
+      "judgements": {
+        "W14_F00": false,
+        "W14_F01": false,
+        "W14_F02": true,
+        "W14_F03": true,
+        "W14_F04": true,
+        "W14_F05": true,
+        "W14_F06": false,
+        "W14_F07": true,
+        "W14_F08": true,
+        "W14_F09": false
+      }
+    }
+  ]
+}

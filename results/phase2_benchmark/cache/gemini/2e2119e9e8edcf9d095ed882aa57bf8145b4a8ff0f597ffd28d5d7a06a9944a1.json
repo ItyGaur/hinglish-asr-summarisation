@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-09T16:27:18",
+  "kind": "judge",
+  "variant": 1,
+  "request": {
+    "model": "gemini-3.6-flash",
+    "temperature": null,
+    "system_instruction": "You are a strict, consistent evaluator of summary content. Output only JSON that matches the schema.",
+    "input": "Decide, for each numbered fact, whether the SUMMARY conveys it.\n\nA fact is supported if the summary states its core information or clearly implies it, even in different words, in another language (English, Hindi or Hinglish) or in another script. It is not supported if it is missing, only vaguely related, or contradicted. Judge each fact independently, using only the summary.\n\nAdditional rules: if the core of a fact is an exact element (a path, keyboard shortcut, command, value or name), the summary must contain that exact element. A garbled product name alone does not make an otherwise correct fact unsupported. Never give credit for content the summary invents.\n\nSUMMARY:\n<<<\nThis tutorial covers command-line arguments in C programming using Ubuntu 11.10 and GCC compiler version 4.6.1. It explains how to pass arguments to a C program through the command line and how to access these arguments within the program. The `main` function takes two parameters: `argc` for the number of arguments and `argv` as an array of strings containing the actual arguments. The first element of `argv` (index 0) is the program name, and subsequent elements are the passed arguments. The tutorial demonstrates this by compiling and running a sample program that prints all passed arguments. It also shows how to compile and run the program with different arguments, such as \"sunday\", \"monday\", and \"tuesday\". The output displays the number of arguments and their values. The tutorial concludes by summarizing that understanding command-line arguments is crucial for writing flexible and interactive programs.\n>>>\n\nFACTS:\nW06_F00: The program demonstrates the use of command line arguments with the main function.\nW06_F01: The stdio.h header file defines core input and output functions.\nW06_F02: In the main function, argc represents the number of command line arguments passed to the program.\nW06_F03: The argc count includes the actual name of the program.\nW06_F04: The argv array stores the actual arguments beginning from index 0.\nW06_F05: The argument at index 0 is the name of the program.\nW06_F06: The argument at index 1 is the first argument passed to the program.\nW06_F07: The compilation command uses gcc to compile the source file into an executable named args.\nW06_F08: Executing the program without additional arguments results in an argument count of 1 because the zeroth argument is the filename itself.\nW06_F09: Running the program with arguments sunday, monday, and tuesday yields an argument count of 4.\nW06_F10: The zeroth argument always provides the name of the executable file.\n\nReturn exactly one judgement per fact id."
+  },
+  "output_text": "{\n  \"judgements\": [\n    {\n      \"fact_id\": \"W06_F00\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W06_F01\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W06_F02\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W06_F03\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W06_F04\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W06_F05\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W06_F06\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W06_F07\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W06_F08\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W06_F09\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W06_F10\",\n      \"supported\": true\n    }\n  ]\n}",
+  "response_model": "gemini-3.6-flash",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 322,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 632,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 632
+      }
+    ],
+    "thoughts_token_count": 1199,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2153,
+    "traffic_type": null
+  },
+  "meta": {
+    "summary_id": "c4687ac309",
+    "pass": 1
+  }
+}

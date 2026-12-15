@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-09T16:21:51",
+  "kind": "judge",
+  "variant": 1,
+  "request": {
+    "model": "gemini-3.6-flash",
+    "temperature": null,
+    "system_instruction": "You are a strict, consistent evaluator of summary content. Output only JSON that matches the schema.",
+    "input": "Decide, for each numbered fact, whether the SUMMARY conveys it.\n\nA fact is supported if the summary states its core information or clearly implies it, even in different words, in another language (English, Hindi or Hinglish) or in another script. It is not supported if it is missing, only vaguely related, or contradicted. Judge each fact independently, using only the summary.\n\nAdditional rules: if the core of a fact is an exact element (a path, keyboard shortcut, command, value or name), the summary must contain that exact element. A garbled product name alone does not make an otherwise correct fact unsupported. Never give credit for content the summary invents.\n\nSUMMARY:\n<<<\nThe tutorial explains how to perform peer review in LibreOffice Writer, using a document as an example. To start, you open a document and enable the \"Record Changes\" feature under the \"Edit Changes\" menu. This allows you to mark any future edits clearly. You can insert comments by typing new text, which appears in a different color. The system records the date and time of the comment along with the commenter's name. You can also delete or modify text within the document. Each change is highlighted in a different color, making it easy to track who made what changes. Multiple reviewers can edit the same document simultaneously. The tutorial demonstrates this by opening a document that was previously edited by a colleague, showing various additions and deletions marked with the reviewer's name. Finally, the saved document includes all these changes, integrating them into the final version.\n>>>\n\nFACTS:\nW07_F00: An author can easily view tracked changes and choose to accept or reject them.\nW07_F01: To set the record changes option, navigate to Edit, go to Changes, and choose the Record option.\nW07_F02: The Show option must also be checked to display ongoing edits clearly.\nW07_F03: Newly inserted text appears in a new color.\nW07_F04: The identity of the commenter is shown along with the date and time of the insertion.\nW07_F05: The reviewer's name is taken from the user name provided during the installation of LibreOffice.\nW07_F06: Deleting text does not actually erase the line but marks it as indicated for deletion.\nW07_F07: Hovering the cursor over deleted text shows a deletion message along with the date and time.\nW07_F08: LibreOffice Writer displays each reviewer's edits in a different color to distinguish their work.\nW07_F09: Hovering the mouse over edited text displays the name of the reviewer.\n\nReturn exactly one judgement per fact id."
+  },
+  "output_text": "{\n  \"judgements\": [\n    {\n      \"fact_id\": \"W07_F00\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W07_F01\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W07_F02\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W07_F03\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W07_F04\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W07_F05\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W07_F06\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W07_F07\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W07_F08\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W07_F09\",\n      \"supported\": false\n    }\n  ]\n}",
+  "response_model": "gemini-3.6-flash",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 294,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 603,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 603
+      }
+    ],
+    "thoughts_token_count": 1348,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2245,
+    "traffic_type": null
+  },
+  "meta": {
+    "summary_id": "73d4d8b249",
+    "pass": 1
+  }
+}

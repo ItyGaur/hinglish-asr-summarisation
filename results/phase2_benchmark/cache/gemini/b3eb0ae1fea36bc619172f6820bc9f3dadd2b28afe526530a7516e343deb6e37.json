@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-09T16:23:13",
+  "kind": "judge",
+  "variant": 1,
+  "request": {
+    "model": "gemini-3.6-flash",
+    "temperature": null,
+    "system_instruction": "You are a strict, consistent evaluator of summary content. Output only JSON that matches the schema.",
+    "input": "Decide, for each numbered fact, whether the SUMMARY conveys it.\n\nA fact is supported if the summary states its core information or clearly implies it, even in different words, in another language (English, Hindi or Hinglish) or in another script. It is not supported if it is missing, only vaguely related, or contradicted. Judge each fact independently, using only the summary.\n\nAdditional rules: if the core of a fact is an exact element (a path, keyboard shortcut, command, value or name), the summary must contain that exact element. A garbled product name alone does not make an otherwise correct fact unsupported. Never give credit for content the summary invents.\n\nSUMMARY:\n<<<\nThis tutorial covers using snippets in the gedit text editor, primarily for programming tasks. Snippets are pre-defined pieces of text or source code that can save time by reducing the need for repetitive typing. To enable snippets in gedit, you must activate the plugin via the Edit > Preferences menu. After enabling, typing `if` followed by Tab inserts an if statement with matching brackets. The intelligent text completion feature also automatically closes quotes and brackets. The Manage Snippets dialog allows you to view and customize existing snippets; clicking on a snippet shows its syntax. For creating custom snippets, go to Tools > Manage Snippets, select C, and click the plus icon to add a new one. Typing the trigger word and pressing Tab inserts the snippet into your code. This tutorial demonstrates how to use predefined snippets like `if` and `else if`, and how to create a simple \"Hello World\" snippet for basic programming tasks.\n>>>\n\nFACTS:\nW03_F00: Snippets are lines of text or source code used frequently in programming to prevent repetitive typing.\nW03_F01: Snippets is a default plugin in the gedit text editor.\nW03_F02: To enable snippets, navigate to Preferences under the Edit menu and check the snippets box in the plugin tab.\nW03_F03: Typing \"if\" and pressing the Tab key automatically inserts the structure of an if statement.\nW03_F04: The Manage Snippets dialog box is accessed by choosing Manage Snippets from the Tools menu.\nW03_F05: The default tab trigger for the C language if snippet is \"if\".\nW03_F06: The tab trigger for the else if snippet is \"elif\".\nW03_F07: Typing \"elif\" and pressing Tab inserts the syntax for an else if statement.\nW03_F08: A new snippet is created by clicking the plus icon located at the bottom right of the window.\nW03_F09: The new snippet is named by typing \"helloworld\" and pressing Enter.\n\nReturn exactly one judgement per fact id."
+  },
+  "output_text": "{\n  \"judgements\": [\n    {\n      \"fact_id\": \"W03_F00\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W03_F01\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W03_F02\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W03_F03\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W03_F04\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W03_F05\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W03_F06\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W03_F07\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W03_F08\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W03_F09\",\n      \"supported\": false\n    }\n  ]\n}",
+  "response_model": "gemini-3.6-flash",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 294,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 619,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 619
+      }
+    ],
+    "thoughts_token_count": 2567,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3480,
+    "traffic_type": null
+  },
+  "meta": {
+    "summary_id": "3a154c1b94",
+    "pass": 1
+  }
+}

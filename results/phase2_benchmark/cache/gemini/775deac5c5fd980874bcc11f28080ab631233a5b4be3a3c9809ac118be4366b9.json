@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-09T16:26:29",
+  "kind": "judge",
+  "variant": 1,
+  "request": {
+    "model": "gemini-3.6-flash",
+    "temperature": null,
+    "system_instruction": "You are a strict, consistent evaluator of summary content. Output only JSON that matches the schema.",
+    "input": "Decide, for each numbered fact, whether the SUMMARY conveys it.\n\nA fact is supported if the summary states its core information or clearly implies it, even in different words, in another language (English, Hindi or Hinglish) or in another script. It is not supported if it is missing, only vaguely related, or contradicted. Judge each fact independently, using only the summary.\n\nAdditional rules: if the core of a fact is an exact element (a path, keyboard shortcut, command, value or name), the summary must contain that exact element. A garbled product name alone does not make an otherwise correct fact unsupported. Never give credit for content the summary invents.\n\nSUMMARY:\n<<<\nIn this tutorial, you learn how to navigate the Periodic Table Trainer on the JChem software for JChem version 3.3-1210. First, open the JChem window and navigate to the folder where the Periodic Table Trainer is located. Then, open the Periodic Table window by clicking on the appropriate symbol on the toolbar. Here, you can view detailed information about each element by clicking on it. To create a new chemical structure, go to the menu, select Preferences, and then click on Prerence Window. Check the box for Implicit Hydrogens and click OK. To form a bond, click on the desired element, right-click on the atom, and select Single Bond. Drag the cursor to the desired location and click to place the bond. For example, to create a sodium fluoride molecule, move the cursor to sodium, right-click, and select Iso Top, Change Element, and Atom Properties. This tutorial covers basic operations like viewing elements, creating bonds, and forming molecules using the JChem software.\n>>>\n\nFACTS:\nW11_F00: The terminal in Ubuntu can be opened by pressing the Ctrl, Alt, and T keys simultaneously.\nW11_F01: JChemPaint is launched from the desktop directory using the command to run its jar file.\nW11_F02: The bottom toolbar contains buttons on the right side for entering an element symbol via keyboard and selecting a drawing symbol from the periodic table.\nW11_F03: Clicking the button to select a new drawing symbol from the periodic table opens the Choose an Element window.\nW11_F04: The information box displays details for the element over which the cursor is positioned.\nW11_F05: Clicking the keyboard element symbol button and then the panel opens a text box where an element symbol can be typed.\nW11_F06: The implicit hydrogens checkbox can be deselected in the Preferences window opened from the Edit menu.\nW11_F07: A small blue circle appears when bringing the cursor over an atom such as xenon before drawing bonds.\nW11_F08: Right-clicking on an atom opens its atom popup menu.\nW11_F09: Selecting the isotopes option opens a menu listing the isotopes of the selected element.\nW11_F10: An atom can be replaced with calcium by selecting calcium from the alkali earth metals category under the change element menu.\n\nReturn exactly one judgement per fact id."
+  },
+  "output_text": "{\n  \"judgements\": [\n    {\n      \"fact_id\": \"W11_F00\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F01\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F02\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F03\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F04\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F05\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F06\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F07\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F08\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F09\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F10\",\n      \"supported\": false\n    }\n  ]\n}",
+  "response_model": "gemini-3.6-flash",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 322,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 694,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 694
+      }
+    ],
+    "thoughts_token_count": 1594,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2610,
+    "traffic_type": null
+  },
+  "meta": {
+    "summary_id": "75e032c147",
+    "pass": 1
+  }
+}

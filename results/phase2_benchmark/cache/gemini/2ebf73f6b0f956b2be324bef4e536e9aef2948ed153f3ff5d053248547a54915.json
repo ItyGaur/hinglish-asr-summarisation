@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-09T16:28:11",
+  "kind": "judge",
+  "variant": 1,
+  "request": {
+    "model": "gemini-3.6-flash",
+    "temperature": null,
+    "system_instruction": "You are a strict, consistent evaluator of summary content. Output only JSON that matches the schema.",
+    "input": "Decide, for each numbered fact, whether the SUMMARY conveys it.\n\nA fact is supported if the summary states its core information or clearly implies it, even in different words, in another language (English, Hindi or Hinglish) or in another script. It is not supported if it is missing, only vaguely related, or contradicted. Judge each fact independently, using only the summary.\n\nAdditional rules: if the core of a fact is an exact element (a path, keyboard shortcut, command, value or name), the summary must contain that exact element. A garbled product name alone does not make an otherwise correct fact unsupported. Never give credit for content the summary invents.\n\nSUMMARY:\n<<<\nThis tutorial covers how to use the \"Find and Replace\" feature in LibreOffice Writer and the \"Spell Check\" feature. First, it explains how to locate and replace text within a document. To do this, you open your document, click on the \"Edit\" option, then select \"Find and Replace.\" Alternatively, you can click the corresponding button on the standard toolbar. You enter the text to find in the \"Search for\" field and the replacement text in the \"Replace with\" field. Clicking \"All Find All\" highlights all instances of the text, and clicking \"All Replace All\" replaces them. Advanced options like \"Backwards,\" \"Current Selection Only,\" and \"Regular Expressions\" are available for more complex searches.\n\nNext, the tutorial demonstrates how to use the \"Spell Check\" feature. This feature checks spelling errors from the current cursor position to the end of the document or selected text. It also suggests adding unknown words to the user's dictionary. To change the language settings, you go to the \"Tools\" menu, select \"Options,\" then choose \"Language Settings.\" Ensure the default language is set to English (USA) and adjust the locale settings if necessary. Finally, enable the auto-spellcheck feature by clicking the appropriate button on the toolbar. Incorrectly spelled words like \"husewife\" will be highlighted, allowing you to correct them.\n>>>\n\nFACTS:\nW18_F00: The Find and Replace feature searches for text and can replace it throughout the entire document.\nW18_F01: Users can access Find and Replace by clicking Edit on the menu bar and selecting Find and Replace.\nW18_F02: The target text to search for must be entered into the Search for field.\nW18_F03: The More Options button contains a list of specific find and replace options.\nW18_F04: The Backwards option searches for text from the bottom of the document upward.\nW18_F05: Spellcheck is used to detect spelling errors in the full document or a selected section of text.\nW18_F06: Spellcheck begins at the current cursor position and proceeds to the end of the document or text selection.\nW18_F07: To access language configurations, click Tools on the menu bar and then select Options.\nW18_F08: The AutoSpellcheck option must be enabled on the toolbar to use the spelling and grammar feature.\n\nReturn exactly one judgement per fact id."
+  },
+  "output_text": "{\n  \"judgements\": [\n    {\n      \"fact_id\": \"W18_F00\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W18_F01\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W18_F02\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W18_F03\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W18_F04\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W18_F05\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W18_F06\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W18_F07\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W18_F08\",\n      \"supported\": true\n    }\n  ]\n}",
+  "response_model": "gemini-3.6-flash",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 266,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 694,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 694
+      }
+    ],
+    "thoughts_token_count": 1140,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2100,
+    "traffic_type": null
+  },
+  "meta": {
+    "summary_id": "efc9c8f3ac",
+    "pass": 1
+  }
+}

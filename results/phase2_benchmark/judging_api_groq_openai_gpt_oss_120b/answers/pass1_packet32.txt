@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "item": "568c002eee",
+      "judgements": {
+        "W21_F00": true,
+        "W21_F01": false,
+        "W21_F02": true,
+        "W21_F03": true,
+        "W21_F04": true,
+        "W21_F05": true,
+        "W21_F06": false,
+        "W21_F07": false,
+        "W21_F08": false,
+        "W21_F09": false,
+        "W21_F10": false
+      }
+    }
+  ]
+}

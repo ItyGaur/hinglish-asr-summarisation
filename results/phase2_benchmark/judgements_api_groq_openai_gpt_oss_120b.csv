@@ -1,0 +1,2621 @@
+pass,summary_id,window_id,condition,fact_id,supported
+1,6c0ac95750,W04,oracle (human transcript),W04_F00,False
+1,6c0ac95750,W04,oracle (human transcript),W04_F01,False
+1,6c0ac95750,W04,oracle (human transcript),W04_F02,False
+1,6c0ac95750,W04,oracle (human transcript),W04_F03,True
+1,6c0ac95750,W04,oracle (human transcript),W04_F04,False
+1,6c0ac95750,W04,oracle (human transcript),W04_F05,False
+1,6c0ac95750,W04,oracle (human transcript),W04_F06,False
+1,6c0ac95750,W04,oracle (human transcript),W04_F07,False
+1,6c0ac95750,W04,oracle (human transcript),W04_F08,True
+1,6c0ac95750,W04,oracle (human transcript),W04_F09,True
+1,6c0ac95750,W04,oracle (human transcript),W04_F10,True
+1,6c0ac95750,W04,oracle (human transcript),W04_F11,True
+1,b585689330,W22,oracle (human transcript),W22_F00,False
+1,b585689330,W22,oracle (human transcript),W22_F01,False
+1,b585689330,W22,oracle (human transcript),W22_F02,False
+1,b585689330,W22,oracle (human transcript),W22_F03,True
+1,b585689330,W22,oracle (human transcript),W22_F04,False
+1,b585689330,W22,oracle (human transcript),W22_F05,False
+1,b585689330,W22,oracle (human transcript),W22_F06,True
+1,b585689330,W22,oracle (human transcript),W22_F07,False
+1,b585689330,W22,oracle (human transcript),W22_F08,True
+1,b585689330,W22,oracle (human transcript),W22_F09,False
+1,b585689330,W22,oracle (human transcript),W22_F10,True
+1,b585689330,W22,oracle (human transcript),W22_F11,False
+1,60acaa056c,W17,oracle (human transcript),W17_F00,True
+1,60acaa056c,W17,oracle (human transcript),W17_F01,True
+1,60acaa056c,W17,oracle (human transcript),W17_F02,False
+1,60acaa056c,W17,oracle (human transcript),W17_F03,True
+1,60acaa056c,W17,oracle (human transcript),W17_F04,True
+1,60acaa056c,W17,oracle (human transcript),W17_F05,True
+1,60acaa056c,W17,oracle (human transcript),W17_F06,False
+1,60acaa056c,W17,oracle (human transcript),W17_F07,False
+1,60acaa056c,W17,oracle (human transcript),W17_F08,False
+1,4fdf42867b,W19,oracle (human transcript),W19_F00,True
+1,4fdf42867b,W19,oracle (human transcript),W19_F01,True
+1,4fdf42867b,W19,oracle (human transcript),W19_F02,True
+1,4fdf42867b,W19,oracle (human transcript),W19_F03,True
+1,4fdf42867b,W19,oracle (human transcript),W19_F04,True
+1,4fdf42867b,W19,oracle (human transcript),W19_F05,True
+1,4fdf42867b,W19,oracle (human transcript),W19_F06,False
+1,4fdf42867b,W19,oracle (human transcript),W19_F07,False
+1,4fdf42867b,W19,oracle (human transcript),W19_F08,True
+1,4fdf42867b,W19,oracle (human transcript),W19_F09,True
+1,fae1aaac86,W01,whisper-small (ours),W01_F00,False
+1,fae1aaac86,W01,whisper-small (ours),W01_F01,False
+1,fae1aaac86,W01,whisper-small (ours),W01_F02,False
+1,fae1aaac86,W01,whisper-small (ours),W01_F03,False
+1,fae1aaac86,W01,whisper-small (ours),W01_F04,False
+1,fae1aaac86,W01,whisper-small (ours),W01_F05,True
+1,fae1aaac86,W01,whisper-small (ours),W01_F06,True
+1,fae1aaac86,W01,whisper-small (ours),W01_F07,False
+1,fae1aaac86,W01,whisper-small (ours),W01_F08,True
+1,fae1aaac86,W01,whisper-small (ours),W01_F09,False
+1,fae1aaac86,W01,whisper-small (ours),W01_F10,False
+1,fae1aaac86,W01,whisper-small (ours),W01_F11,True
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F00,True
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F01,False
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F02,True
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F03,True
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F04,True
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F05,True
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F06,False
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F07,False
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F08,True
+1,17d4e96b15,W03,whisper-large-v3 (base),W03_F09,False
+1,dba7fecb37,W08,whisper-small (ours),W08_F00,False
+1,dba7fecb37,W08,whisper-small (ours),W08_F01,False
+1,dba7fecb37,W08,whisper-small (ours),W08_F02,False
+1,dba7fecb37,W08,whisper-small (ours),W08_F03,False
+1,dba7fecb37,W08,whisper-small (ours),W08_F04,False
+1,dba7fecb37,W08,whisper-small (ours),W08_F05,False
+1,dba7fecb37,W08,whisper-small (ours),W08_F06,False
+1,dba7fecb37,W08,whisper-small (ours),W08_F07,False
+1,dba7fecb37,W08,whisper-small (ours),W08_F08,True
+1,dba7fecb37,W08,whisper-small (ours),W08_F09,True
+1,dba7fecb37,W08,whisper-small (ours),W08_F10,False
+1,7c035be01e,W18,whisper-large-v3 (base),W18_F00,True
+1,7c035be01e,W18,whisper-large-v3 (base),W18_F01,False
+1,7c035be01e,W18,whisper-large-v3 (base),W18_F02,True
+1,7c035be01e,W18,whisper-large-v3 (base),W18_F03,False
+1,7c035be01e,W18,whisper-large-v3 (base),W18_F04,False
+1,7c035be01e,W18,whisper-large-v3 (base),W18_F05,False
+1,7c035be01e,W18,whisper-large-v3 (base),W18_F06,False
+1,7c035be01e,W18,whisper-large-v3 (base),W18_F07,False
+1,7c035be01e,W18,whisper-large-v3 (base),W18_F08,True
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F00,False
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F01,False
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F02,False
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F03,False
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F04,True
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F05,False
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F06,True
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F07,False
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F08,True
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F09,True
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F10,True
+1,3c76dd55ef,W04,whisper-large-v3 (base),W04_F11,True
+1,acfb16611f,W13,whisper-small (base),W13_F00,False
+1,acfb16611f,W13,whisper-small (base),W13_F01,False
+1,acfb16611f,W13,whisper-small (base),W13_F02,False
+1,acfb16611f,W13,whisper-small (base),W13_F03,False
+1,acfb16611f,W13,whisper-small (base),W13_F04,False
+1,acfb16611f,W13,whisper-small (base),W13_F05,False
+1,acfb16611f,W13,whisper-small (base),W13_F06,False
+1,acfb16611f,W13,whisper-small (base),W13_F07,False
+1,acfb16611f,W13,whisper-small (base),W13_F08,False
+1,acfb16611f,W13,whisper-small (base),W13_F09,False
+1,6b8c226b33,W14,oracle (human transcript),W14_F00,False
+1,6b8c226b33,W14,oracle (human transcript),W14_F01,False
+1,6b8c226b33,W14,oracle (human transcript),W14_F02,False
+1,6b8c226b33,W14,oracle (human transcript),W14_F03,False
+1,6b8c226b33,W14,oracle (human transcript),W14_F04,False
+1,6b8c226b33,W14,oracle (human transcript),W14_F05,False
+1,6b8c226b33,W14,oracle (human transcript),W14_F06,False
+1,6b8c226b33,W14,oracle (human transcript),W14_F07,True
+1,6b8c226b33,W14,oracle (human transcript),W14_F08,False
+1,6b8c226b33,W14,oracle (human transcript),W14_F09,True
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F00,True
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F01,False
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F02,True
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F03,True
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F04,True
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F05,True
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F06,True
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F07,False
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F08,True
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F09,True
+1,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F10,True
+1,13e5ffde44,W14,whisper-small (ours),W14_F00,False
+1,13e5ffde44,W14,whisper-small (ours),W14_F01,False
+1,13e5ffde44,W14,whisper-small (ours),W14_F02,True
+1,13e5ffde44,W14,whisper-small (ours),W14_F03,True
+1,13e5ffde44,W14,whisper-small (ours),W14_F04,True
+1,13e5ffde44,W14,whisper-small (ours),W14_F05,False
+1,13e5ffde44,W14,whisper-small (ours),W14_F06,False
+1,13e5ffde44,W14,whisper-small (ours),W14_F07,True
+1,13e5ffde44,W14,whisper-small (ours),W14_F08,True
+1,13e5ffde44,W14,whisper-small (ours),W14_F09,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F00,True
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F01,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F02,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F03,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F04,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F05,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F06,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F07,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F08,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F09,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F10,False
+1,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F11,False
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F00,True
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F01,True
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F02,True
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F03,False
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F04,True
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F05,True
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F06,True
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F07,True
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F08,False
+1,8b78b042ab,W09,whisper-large-v3 (base),W09_F09,True
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F00,True
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F01,True
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F02,False
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F03,False
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F04,True
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F05,True
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F06,False
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F07,True
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F08,False
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F09,True
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F10,False
+1,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F11,True
+1,356bd7d63d,W09,whisper-small (base),W09_F00,False
+1,356bd7d63d,W09,whisper-small (base),W09_F01,False
+1,356bd7d63d,W09,whisper-small (base),W09_F02,False
+1,356bd7d63d,W09,whisper-small (base),W09_F03,False
+1,356bd7d63d,W09,whisper-small (base),W09_F04,True
+1,356bd7d63d,W09,whisper-small (base),W09_F05,False
+1,356bd7d63d,W09,whisper-small (base),W09_F06,False
+1,356bd7d63d,W09,whisper-small (base),W09_F07,False
+1,356bd7d63d,W09,whisper-small (base),W09_F08,False
+1,356bd7d63d,W09,whisper-small (base),W09_F09,True
+1,efc9c8f3ac,W18,oracle (human transcript),W18_F00,True
+1,efc9c8f3ac,W18,oracle (human transcript),W18_F01,True
+1,efc9c8f3ac,W18,oracle (human transcript),W18_F02,True
+1,efc9c8f3ac,W18,oracle (human transcript),W18_F03,False
+1,efc9c8f3ac,W18,oracle (human transcript),W18_F04,True
+1,efc9c8f3ac,W18,oracle (human transcript),W18_F05,True
+1,efc9c8f3ac,W18,oracle (human transcript),W18_F06,True
+1,efc9c8f3ac,W18,oracle (human transcript),W18_F07,True
+1,efc9c8f3ac,W18,oracle (human transcript),W18_F08,True
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F00,False
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F01,False
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F02,False
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F03,True
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F04,True
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F05,False
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F06,False
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F07,True
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F08,False
+1,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F09,False
+1,3a154c1b94,W03,oracle (human transcript),W03_F00,True
+1,3a154c1b94,W03,oracle (human transcript),W03_F01,True
+1,3a154c1b94,W03,oracle (human transcript),W03_F02,True
+1,3a154c1b94,W03,oracle (human transcript),W03_F03,True
+1,3a154c1b94,W03,oracle (human transcript),W03_F04,True
+1,3a154c1b94,W03,oracle (human transcript),W03_F05,True
+1,3a154c1b94,W03,oracle (human transcript),W03_F06,False
+1,3a154c1b94,W03,oracle (human transcript),W03_F07,False
+1,3a154c1b94,W03,oracle (human transcript),W03_F08,True
+1,3a154c1b94,W03,oracle (human transcript),W03_F09,False
+1,d6added1a4,W22,whisper-small (ours),W22_F00,False
+1,d6added1a4,W22,whisper-small (ours),W22_F01,True
+1,d6added1a4,W22,whisper-small (ours),W22_F02,False
+1,d6added1a4,W22,whisper-small (ours),W22_F03,True
+1,d6added1a4,W22,whisper-small (ours),W22_F04,False
+1,d6added1a4,W22,whisper-small (ours),W22_F05,False
+1,d6added1a4,W22,whisper-small (ours),W22_F06,False
+1,d6added1a4,W22,whisper-small (ours),W22_F07,False
+1,d6added1a4,W22,whisper-small (ours),W22_F08,False
+1,d6added1a4,W22,whisper-small (ours),W22_F09,False
+1,d6added1a4,W22,whisper-small (ours),W22_F10,True
+1,d6added1a4,W22,whisper-small (ours),W22_F11,True
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F00,True
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F01,False
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F02,True
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F03,False
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F04,True
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F05,True
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F06,False
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F07,True
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F08,True
+1,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F09,False
+1,959bd99e31,W00,whisper-small (ours),W00_F00,True
+1,959bd99e31,W00,whisper-small (ours),W00_F01,False
+1,959bd99e31,W00,whisper-small (ours),W00_F02,False
+1,959bd99e31,W00,whisper-small (ours),W00_F03,False
+1,959bd99e31,W00,whisper-small (ours),W00_F04,False
+1,959bd99e31,W00,whisper-small (ours),W00_F05,True
+1,959bd99e31,W00,whisper-small (ours),W00_F06,False
+1,959bd99e31,W00,whisper-small (ours),W00_F07,True
+1,959bd99e31,W00,whisper-small (ours),W00_F08,False
+1,3650684781,W23,oracle (human transcript),W23_F00,True
+1,3650684781,W23,oracle (human transcript),W23_F01,True
+1,3650684781,W23,oracle (human transcript),W23_F02,True
+1,3650684781,W23,oracle (human transcript),W23_F03,False
+1,3650684781,W23,oracle (human transcript),W23_F04,True
+1,3650684781,W23,oracle (human transcript),W23_F05,True
+1,3650684781,W23,oracle (human transcript),W23_F06,True
+1,3650684781,W23,oracle (human transcript),W23_F07,False
+1,3650684781,W23,oracle (human transcript),W23_F08,False
+1,e9a46c2880,W01,whisper-small (base),W01_F00,False
+1,e9a46c2880,W01,whisper-small (base),W01_F01,True
+1,e9a46c2880,W01,whisper-small (base),W01_F02,False
+1,e9a46c2880,W01,whisper-small (base),W01_F03,False
+1,e9a46c2880,W01,whisper-small (base),W01_F04,False
+1,e9a46c2880,W01,whisper-small (base),W01_F05,False
+1,e9a46c2880,W01,whisper-small (base),W01_F06,False
+1,e9a46c2880,W01,whisper-small (base),W01_F07,False
+1,e9a46c2880,W01,whisper-small (base),W01_F08,True
+1,e9a46c2880,W01,whisper-small (base),W01_F09,False
+1,e9a46c2880,W01,whisper-small (base),W01_F10,False
+1,e9a46c2880,W01,whisper-small (base),W01_F11,False
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F00,True
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F01,True
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F02,False
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F03,False
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F04,False
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F05,True
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F06,False
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F07,True
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F08,True
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F09,False
+1,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F10,False
+1,b98821fa18,W22,whisper-small (base),W22_F00,False
+1,b98821fa18,W22,whisper-small (base),W22_F01,False
+1,b98821fa18,W22,whisper-small (base),W22_F02,False
+1,b98821fa18,W22,whisper-small (base),W22_F03,False
+1,b98821fa18,W22,whisper-small (base),W22_F04,False
+1,b98821fa18,W22,whisper-small (base),W22_F05,False
+1,b98821fa18,W22,whisper-small (base),W22_F06,False
+1,b98821fa18,W22,whisper-small (base),W22_F07,False
+1,b98821fa18,W22,whisper-small (base),W22_F08,True
+1,b98821fa18,W22,whisper-small (base),W22_F09,False
+1,b98821fa18,W22,whisper-small (base),W22_F10,False
+1,b98821fa18,W22,whisper-small (base),W22_F11,False
+1,711096c27d,W20,whisper-small (base),W20_F00,True
+1,711096c27d,W20,whisper-small (base),W20_F01,True
+1,711096c27d,W20,whisper-small (base),W20_F02,True
+1,711096c27d,W20,whisper-small (base),W20_F03,False
+1,711096c27d,W20,whisper-small (base),W20_F04,False
+1,711096c27d,W20,whisper-small (base),W20_F05,True
+1,711096c27d,W20,whisper-small (base),W20_F06,False
+1,711096c27d,W20,whisper-small (base),W20_F07,False
+1,711096c27d,W20,whisper-small (base),W20_F08,True
+1,711096c27d,W20,whisper-small (base),W20_F09,True
+1,711096c27d,W20,whisper-small (base),W20_F10,True
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F00,False
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F01,False
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F02,False
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F03,True
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F04,False
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F05,False
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F06,True
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F07,False
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F08,False
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F09,False
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F10,False
+1,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F11,False
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F00,False
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F01,False
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F02,False
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F03,False
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F04,False
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F05,False
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F06,False
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F07,False
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F08,True
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F09,True
+1,472e4cdb3f,W11,whisper-large-v3 (base),W11_F10,False
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F00,True
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F01,True
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F02,True
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F03,True
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F04,False
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F05,True
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F06,True
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F07,True
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F08,False
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F09,False
+1,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F10,False
+1,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F00,True
+1,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F01,True
+1,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F02,False
+1,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F03,True
+1,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F04,True
+1,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F05,False
+1,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F06,False
+1,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F07,False
+1,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F08,False
+1,1f1f25a8df,W12,whisper-small (ours),W12_F00,True
+1,1f1f25a8df,W12,whisper-small (ours),W12_F01,False
+1,1f1f25a8df,W12,whisper-small (ours),W12_F02,True
+1,1f1f25a8df,W12,whisper-small (ours),W12_F03,True
+1,1f1f25a8df,W12,whisper-small (ours),W12_F04,False
+1,1f1f25a8df,W12,whisper-small (ours),W12_F05,False
+1,1f1f25a8df,W12,whisper-small (ours),W12_F06,True
+1,1f1f25a8df,W12,whisper-small (ours),W12_F07,True
+1,1f1f25a8df,W12,whisper-small (ours),W12_F08,False
+1,1f1f25a8df,W12,whisper-small (ours),W12_F09,True
+1,1f1f25a8df,W12,whisper-small (ours),W12_F10,False
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F00,False
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F01,True
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F02,False
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F03,False
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F04,False
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F05,False
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F06,False
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F07,False
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F08,True
+1,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F09,False
+1,0887802b27,W16,whisper-small (ours),W16_F00,False
+1,0887802b27,W16,whisper-small (ours),W16_F01,True
+1,0887802b27,W16,whisper-small (ours),W16_F02,True
+1,0887802b27,W16,whisper-small (ours),W16_F03,True
+1,0887802b27,W16,whisper-small (ours),W16_F04,False
+1,0887802b27,W16,whisper-small (ours),W16_F05,False
+1,0887802b27,W16,whisper-small (ours),W16_F06,False
+1,0887802b27,W16,whisper-small (ours),W16_F07,False
+1,0887802b27,W16,whisper-small (ours),W16_F08,True
+1,0887802b27,W16,whisper-small (ours),W16_F09,True
+1,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F00,True
+1,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F01,False
+1,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F02,False
+1,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F03,False
+1,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F04,True
+1,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F05,True
+1,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F06,False
+1,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F07,False
+1,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F08,True
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F00,True
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F01,True
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F02,True
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F03,False
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F04,False
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F05,False
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F06,False
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F07,False
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F08,True
+1,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F09,False
+1,0bbfba1788,W24,whisper-small (base),W24_F00,False
+1,0bbfba1788,W24,whisper-small (base),W24_F01,False
+1,0bbfba1788,W24,whisper-small (base),W24_F02,False
+1,0bbfba1788,W24,whisper-small (base),W24_F03,False
+1,0bbfba1788,W24,whisper-small (base),W24_F04,False
+1,0bbfba1788,W24,whisper-small (base),W24_F05,False
+1,0bbfba1788,W24,whisper-small (base),W24_F06,False
+1,0bbfba1788,W24,whisper-small (base),W24_F07,True
+1,0bbfba1788,W24,whisper-small (base),W24_F08,False
+1,0bbfba1788,W24,whisper-small (base),W24_F09,False
+1,253a44ce7f,W09,whisper-small (ours),W09_F00,True
+1,253a44ce7f,W09,whisper-small (ours),W09_F01,False
+1,253a44ce7f,W09,whisper-small (ours),W09_F02,False
+1,253a44ce7f,W09,whisper-small (ours),W09_F03,True
+1,253a44ce7f,W09,whisper-small (ours),W09_F04,False
+1,253a44ce7f,W09,whisper-small (ours),W09_F05,True
+1,253a44ce7f,W09,whisper-small (ours),W09_F06,False
+1,253a44ce7f,W09,whisper-small (ours),W09_F07,False
+1,253a44ce7f,W09,whisper-small (ours),W09_F08,False
+1,253a44ce7f,W09,whisper-small (ours),W09_F09,True
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F00,False
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F01,True
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F02,False
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F03,False
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F04,True
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F05,False
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F06,False
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F07,False
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F08,True
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F09,True
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F10,False
+1,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F11,True
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F00,True
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F01,True
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F02,False
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F03,True
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F04,False
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F05,False
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F06,True
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F07,False
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F08,True
+1,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F09,False
+1,65874cd7df,W11,oracle (human transcript),W11_F00,False
+1,65874cd7df,W11,oracle (human transcript),W11_F01,True
+1,65874cd7df,W11,oracle (human transcript),W11_F02,False
+1,65874cd7df,W11,oracle (human transcript),W11_F03,False
+1,65874cd7df,W11,oracle (human transcript),W11_F04,True
+1,65874cd7df,W11,oracle (human transcript),W11_F05,False
+1,65874cd7df,W11,oracle (human transcript),W11_F06,True
+1,65874cd7df,W11,oracle (human transcript),W11_F07,False
+1,65874cd7df,W11,oracle (human transcript),W11_F08,True
+1,65874cd7df,W11,oracle (human transcript),W11_F09,True
+1,65874cd7df,W11,oracle (human transcript),W11_F10,True
+1,86b07b09c9,W10,whisper-small (base),W10_F00,False
+1,86b07b09c9,W10,whisper-small (base),W10_F01,False
+1,86b07b09c9,W10,whisper-small (base),W10_F02,False
+1,86b07b09c9,W10,whisper-small (base),W10_F03,False
+1,86b07b09c9,W10,whisper-small (base),W10_F04,False
+1,86b07b09c9,W10,whisper-small (base),W10_F05,False
+1,86b07b09c9,W10,whisper-small (base),W10_F06,False
+1,86b07b09c9,W10,whisper-small (base),W10_F07,False
+1,86b07b09c9,W10,whisper-small (base),W10_F08,False
+1,86b07b09c9,W10,whisper-small (base),W10_F09,True
+1,3e5085c072,W16,whisper-small (base),W16_F00,True
+1,3e5085c072,W16,whisper-small (base),W16_F01,True
+1,3e5085c072,W16,whisper-small (base),W16_F02,False
+1,3e5085c072,W16,whisper-small (base),W16_F03,False
+1,3e5085c072,W16,whisper-small (base),W16_F04,True
+1,3e5085c072,W16,whisper-small (base),W16_F05,True
+1,3e5085c072,W16,whisper-small (base),W16_F06,False
+1,3e5085c072,W16,whisper-small (base),W16_F07,False
+1,3e5085c072,W16,whisper-small (base),W16_F08,True
+1,3e5085c072,W16,whisper-small (base),W16_F09,False
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F00,True
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F01,False
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F02,False
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F03,True
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F04,False
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F05,False
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F06,False
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F07,True
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F08,False
+1,a937194eeb,W14,whisper-large-v3 (base),W14_F09,False
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F00,False
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F01,True
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F02,False
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F03,True
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F04,True
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F05,False
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F06,False
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F07,False
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F08,True
+1,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F09,False
+1,96e04492df,W21,whisper-large-v3 (base),W21_F00,True
+1,96e04492df,W21,whisper-large-v3 (base),W21_F01,False
+1,96e04492df,W21,whisper-large-v3 (base),W21_F02,False
+1,96e04492df,W21,whisper-large-v3 (base),W21_F03,True
+1,96e04492df,W21,whisper-large-v3 (base),W21_F04,True
+1,96e04492df,W21,whisper-large-v3 (base),W21_F05,True
+1,96e04492df,W21,whisper-large-v3 (base),W21_F06,True
+1,96e04492df,W21,whisper-large-v3 (base),W21_F07,False
+1,96e04492df,W21,whisper-large-v3 (base),W21_F08,False
+1,96e04492df,W21,whisper-large-v3 (base),W21_F09,True
+1,96e04492df,W21,whisper-large-v3 (base),W21_F10,False
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F00,False
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F01,True
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F02,True
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F03,True
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F04,False
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F05,False
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F06,False
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F07,True
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F08,True
+1,e9c2935289,W15,whisper-large-v3 (base),W15_F09,True
+1,1718acdf85,W07,oracle (human transcript),W07_F00,False
+1,1718acdf85,W07,oracle (human transcript),W07_F01,False
+1,1718acdf85,W07,oracle (human transcript),W07_F02,False
+1,1718acdf85,W07,oracle (human transcript),W07_F03,True
+1,1718acdf85,W07,oracle (human transcript),W07_F04,True
+1,1718acdf85,W07,oracle (human transcript),W07_F05,False
+1,1718acdf85,W07,oracle (human transcript),W07_F06,True
+1,1718acdf85,W07,oracle (human transcript),W07_F07,False
+1,1718acdf85,W07,oracle (human transcript),W07_F08,True
+1,1718acdf85,W07,oracle (human transcript),W07_F09,False
+1,d22a75aa6d,W18,whisper-small (base),W18_F00,True
+1,d22a75aa6d,W18,whisper-small (base),W18_F01,False
+1,d22a75aa6d,W18,whisper-small (base),W18_F02,True
+1,d22a75aa6d,W18,whisper-small (base),W18_F03,False
+1,d22a75aa6d,W18,whisper-small (base),W18_F04,False
+1,d22a75aa6d,W18,whisper-small (base),W18_F05,False
+1,d22a75aa6d,W18,whisper-small (base),W18_F06,False
+1,d22a75aa6d,W18,whisper-small (base),W18_F07,False
+1,d22a75aa6d,W18,whisper-small (base),W18_F08,False
+1,9db9a110a5,W08,oracle (human transcript),W08_F00,True
+1,9db9a110a5,W08,oracle (human transcript),W08_F01,False
+1,9db9a110a5,W08,oracle (human transcript),W08_F02,False
+1,9db9a110a5,W08,oracle (human transcript),W08_F03,False
+1,9db9a110a5,W08,oracle (human transcript),W08_F04,False
+1,9db9a110a5,W08,oracle (human transcript),W08_F05,True
+1,9db9a110a5,W08,oracle (human transcript),W08_F06,False
+1,9db9a110a5,W08,oracle (human transcript),W08_F07,True
+1,9db9a110a5,W08,oracle (human transcript),W08_F08,True
+1,9db9a110a5,W08,oracle (human transcript),W08_F09,True
+1,9db9a110a5,W08,oracle (human transcript),W08_F10,True
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F00,False
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F01,True
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F02,True
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F03,True
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F04,True
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F05,True
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F06,True
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F07,True
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F08,True
+1,749dc9bc36,W16,whisper-large-v3 (base),W16_F09,False
+1,a97ccfdcfb,W23,whisper-small (ours),W23_F00,True
+1,a97ccfdcfb,W23,whisper-small (ours),W23_F01,False
+1,a97ccfdcfb,W23,whisper-small (ours),W23_F02,False
+1,a97ccfdcfb,W23,whisper-small (ours),W23_F03,False
+1,a97ccfdcfb,W23,whisper-small (ours),W23_F04,True
+1,a97ccfdcfb,W23,whisper-small (ours),W23_F05,True
+1,a97ccfdcfb,W23,whisper-small (ours),W23_F06,True
+1,a97ccfdcfb,W23,whisper-small (ours),W23_F07,False
+1,a97ccfdcfb,W23,whisper-small (ours),W23_F08,False
+1,50c88d57c5,W24,whisper-small (ours),W24_F00,True
+1,50c88d57c5,W24,whisper-small (ours),W24_F01,False
+1,50c88d57c5,W24,whisper-small (ours),W24_F02,False
+1,50c88d57c5,W24,whisper-small (ours),W24_F03,False
+1,50c88d57c5,W24,whisper-small (ours),W24_F04,False
+1,50c88d57c5,W24,whisper-small (ours),W24_F05,True
+1,50c88d57c5,W24,whisper-small (ours),W24_F06,False
+1,50c88d57c5,W24,whisper-small (ours),W24_F07,False
+1,50c88d57c5,W24,whisper-small (ours),W24_F08,False
+1,50c88d57c5,W24,whisper-small (ours),W24_F09,True
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F00,True
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F01,False
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F02,True
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F03,True
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F04,True
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F05,True
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F06,True
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F07,False
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F08,True
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F09,True
+1,dfe689ae66,W06,whisper-large-v3 (base),W06_F10,True
+1,1adde329c6,W00,whisper-large-v3 (base),W00_F00,False
+1,1adde329c6,W00,whisper-large-v3 (base),W00_F01,False
+1,1adde329c6,W00,whisper-large-v3 (base),W00_F02,False
+1,1adde329c6,W00,whisper-large-v3 (base),W00_F03,False
+1,1adde329c6,W00,whisper-large-v3 (base),W00_F04,False
+1,1adde329c6,W00,whisper-large-v3 (base),W00_F05,True
+1,1adde329c6,W00,whisper-large-v3 (base),W00_F06,True
+1,1adde329c6,W00,whisper-large-v3 (base),W00_F07,False
+1,1adde329c6,W00,whisper-large-v3 (base),W00_F08,False
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F00,False
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F01,False
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F02,False
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F03,False
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F04,False
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F05,True
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F06,False
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F07,False
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F08,False
+1,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F09,True
+1,58687ec097,W07,whisper-small (base),W07_F00,False
+1,58687ec097,W07,whisper-small (base),W07_F01,False
+1,58687ec097,W07,whisper-small (base),W07_F02,False
+1,58687ec097,W07,whisper-small (base),W07_F03,True
+1,58687ec097,W07,whisper-small (base),W07_F04,False
+1,58687ec097,W07,whisper-small (base),W07_F05,False
+1,58687ec097,W07,whisper-small (base),W07_F06,False
+1,58687ec097,W07,whisper-small (base),W07_F07,False
+1,58687ec097,W07,whisper-small (base),W07_F08,True
+1,58687ec097,W07,whisper-small (base),W07_F09,False
+1,012797f867,W02,whisper-small (base),W02_F00,False
+1,012797f867,W02,whisper-small (base),W02_F01,False
+1,012797f867,W02,whisper-small (base),W02_F02,False
+1,012797f867,W02,whisper-small (base),W02_F03,False
+1,012797f867,W02,whisper-small (base),W02_F04,False
+1,012797f867,W02,whisper-small (base),W02_F05,False
+1,012797f867,W02,whisper-small (base),W02_F06,False
+1,012797f867,W02,whisper-small (base),W02_F07,False
+1,012797f867,W02,whisper-small (base),W02_F08,False
+1,012797f867,W02,whisper-small (base),W02_F09,False
+1,012797f867,W02,whisper-small (base),W02_F10,False
+1,012797f867,W02,whisper-small (base),W02_F11,False
+1,6790a5032e,W20,oracle (human transcript),W20_F00,True
+1,6790a5032e,W20,oracle (human transcript),W20_F01,False
+1,6790a5032e,W20,oracle (human transcript),W20_F02,True
+1,6790a5032e,W20,oracle (human transcript),W20_F03,True
+1,6790a5032e,W20,oracle (human transcript),W20_F04,True
+1,6790a5032e,W20,oracle (human transcript),W20_F05,True
+1,6790a5032e,W20,oracle (human transcript),W20_F06,True
+1,6790a5032e,W20,oracle (human transcript),W20_F07,False
+1,6790a5032e,W20,oracle (human transcript),W20_F08,True
+1,6790a5032e,W20,oracle (human transcript),W20_F09,True
+1,6790a5032e,W20,oracle (human transcript),W20_F10,True
+1,fcdde04201,W10,whisper-small (ours),W10_F00,True
+1,fcdde04201,W10,whisper-small (ours),W10_F01,False
+1,fcdde04201,W10,whisper-small (ours),W10_F02,True
+1,fcdde04201,W10,whisper-small (ours),W10_F03,False
+1,fcdde04201,W10,whisper-small (ours),W10_F04,True
+1,fcdde04201,W10,whisper-small (ours),W10_F05,False
+1,fcdde04201,W10,whisper-small (ours),W10_F06,True
+1,fcdde04201,W10,whisper-small (ours),W10_F07,True
+1,fcdde04201,W10,whisper-small (ours),W10_F08,True
+1,fcdde04201,W10,whisper-small (ours),W10_F09,False
+1,12b6135324,W19,whisper-large-v3 (base),W19_F00,True
+1,12b6135324,W19,whisper-large-v3 (base),W19_F01,False
+1,12b6135324,W19,whisper-large-v3 (base),W19_F02,True
+1,12b6135324,W19,whisper-large-v3 (base),W19_F03,True
+1,12b6135324,W19,whisper-large-v3 (base),W19_F04,False
+1,12b6135324,W19,whisper-large-v3 (base),W19_F05,True
+1,12b6135324,W19,whisper-large-v3 (base),W19_F06,True
+1,12b6135324,W19,whisper-large-v3 (base),W19_F07,False
+1,12b6135324,W19,whisper-large-v3 (base),W19_F08,False
+1,12b6135324,W19,whisper-large-v3 (base),W19_F09,True
+1,ae45b29e10,W03,whisper-small (base),W03_F00,False
+1,ae45b29e10,W03,whisper-small (base),W03_F01,False
+1,ae45b29e10,W03,whisper-small (base),W03_F02,False
+1,ae45b29e10,W03,whisper-small (base),W03_F03,False
+1,ae45b29e10,W03,whisper-small (base),W03_F04,False
+1,ae45b29e10,W03,whisper-small (base),W03_F05,False
+1,ae45b29e10,W03,whisper-small (base),W03_F06,False
+1,ae45b29e10,W03,whisper-small (base),W03_F07,False
+1,ae45b29e10,W03,whisper-small (base),W03_F08,False
+1,ae45b29e10,W03,whisper-small (base),W03_F09,False
+1,32d3306517,W23,whisper-large-v3 (base),W23_F00,False
+1,32d3306517,W23,whisper-large-v3 (base),W23_F01,False
+1,32d3306517,W23,whisper-large-v3 (base),W23_F02,False
+1,32d3306517,W23,whisper-large-v3 (base),W23_F03,False
+1,32d3306517,W23,whisper-large-v3 (base),W23_F04,True
+1,32d3306517,W23,whisper-large-v3 (base),W23_F05,True
+1,32d3306517,W23,whisper-large-v3 (base),W23_F06,True
+1,32d3306517,W23,whisper-large-v3 (base),W23_F07,True
+1,32d3306517,W23,whisper-large-v3 (base),W23_F08,False
+1,490482aa65,W10,oracle (human transcript),W10_F00,False
+1,490482aa65,W10,oracle (human transcript),W10_F01,True
+1,490482aa65,W10,oracle (human transcript),W10_F02,False
+1,490482aa65,W10,oracle (human transcript),W10_F03,True
+1,490482aa65,W10,oracle (human transcript),W10_F04,False
+1,490482aa65,W10,oracle (human transcript),W10_F05,False
+1,490482aa65,W10,oracle (human transcript),W10_F06,False
+1,490482aa65,W10,oracle (human transcript),W10_F07,False
+1,490482aa65,W10,oracle (human transcript),W10_F08,True
+1,490482aa65,W10,oracle (human transcript),W10_F09,False
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F00,True
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F01,False
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F02,False
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F03,False
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F04,True
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F05,False
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F06,False
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F07,True
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F08,False
+1,8b693241e4,W24,whisper-large-v3 (base),W24_F09,True
+1,03799d502c,W12,oracle (human transcript),W12_F00,True
+1,03799d502c,W12,oracle (human transcript),W12_F01,True
+1,03799d502c,W12,oracle (human transcript),W12_F02,True
+1,03799d502c,W12,oracle (human transcript),W12_F03,True
+1,03799d502c,W12,oracle (human transcript),W12_F04,False
+1,03799d502c,W12,oracle (human transcript),W12_F05,True
+1,03799d502c,W12,oracle (human transcript),W12_F06,True
+1,03799d502c,W12,oracle (human transcript),W12_F07,True
+1,03799d502c,W12,oracle (human transcript),W12_F08,False
+1,03799d502c,W12,oracle (human transcript),W12_F09,False
+1,03799d502c,W12,oracle (human transcript),W12_F10,False
+1,a4743c13db,W15,whisper-small (base),W15_F00,False
+1,a4743c13db,W15,whisper-small (base),W15_F01,True
+1,a4743c13db,W15,whisper-small (base),W15_F02,True
+1,a4743c13db,W15,whisper-small (base),W15_F03,False
+1,a4743c13db,W15,whisper-small (base),W15_F04,False
+1,a4743c13db,W15,whisper-small (base),W15_F05,False
+1,a4743c13db,W15,whisper-small (base),W15_F06,False
+1,a4743c13db,W15,whisper-small (base),W15_F07,False
+1,a4743c13db,W15,whisper-small (base),W15_F08,False
+1,a4743c13db,W15,whisper-small (base),W15_F09,True
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F00,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F01,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F02,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F03,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F04,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F05,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F06,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F07,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F08,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F09,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F10,False
+1,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F11,False
+1,9ded161ad5,W19,whisper-small (base),W19_F00,False
+1,9ded161ad5,W19,whisper-small (base),W19_F01,False
+1,9ded161ad5,W19,whisper-small (base),W19_F02,False
+1,9ded161ad5,W19,whisper-small (base),W19_F03,False
+1,9ded161ad5,W19,whisper-small (base),W19_F04,False
+1,9ded161ad5,W19,whisper-small (base),W19_F05,False
+1,9ded161ad5,W19,whisper-small (base),W19_F06,False
+1,9ded161ad5,W19,whisper-small (base),W19_F07,False
+1,9ded161ad5,W19,whisper-small (base),W19_F08,False
+1,9ded161ad5,W19,whisper-small (base),W19_F09,False
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F00,False
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F01,False
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F02,True
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F03,False
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F04,False
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F05,False
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F06,False
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F07,True
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F08,False
+1,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F09,False
+1,13b0d145d2,W04,whisper-small (base),W04_F00,False
+1,13b0d145d2,W04,whisper-small (base),W04_F01,False
+1,13b0d145d2,W04,whisper-small (base),W04_F02,True
+1,13b0d145d2,W04,whisper-small (base),W04_F03,False
+1,13b0d145d2,W04,whisper-small (base),W04_F04,False
+1,13b0d145d2,W04,whisper-small (base),W04_F05,False
+1,13b0d145d2,W04,whisper-small (base),W04_F06,False
+1,13b0d145d2,W04,whisper-small (base),W04_F07,False
+1,13b0d145d2,W04,whisper-small (base),W04_F08,True
+1,13b0d145d2,W04,whisper-small (base),W04_F09,False
+1,13b0d145d2,W04,whisper-small (base),W04_F10,False
+1,13b0d145d2,W04,whisper-small (base),W04_F11,False
+1,0b7962ab03,W19,whisper-small (ours),W19_F00,False
+1,0b7962ab03,W19,whisper-small (ours),W19_F01,False
+1,0b7962ab03,W19,whisper-small (ours),W19_F02,True
+1,0b7962ab03,W19,whisper-small (ours),W19_F03,False
+1,0b7962ab03,W19,whisper-small (ours),W19_F04,True
+1,0b7962ab03,W19,whisper-small (ours),W19_F05,True
+1,0b7962ab03,W19,whisper-small (ours),W19_F06,True
+1,0b7962ab03,W19,whisper-small (ours),W19_F07,True
+1,0b7962ab03,W19,whisper-small (ours),W19_F08,True
+1,0b7962ab03,W19,whisper-small (ours),W19_F09,True
+1,75e032c147,W11,whisper-small (base),W11_F00,False
+1,75e032c147,W11,whisper-small (base),W11_F01,False
+1,75e032c147,W11,whisper-small (base),W11_F02,False
+1,75e032c147,W11,whisper-small (base),W11_F03,False
+1,75e032c147,W11,whisper-small (base),W11_F04,False
+1,75e032c147,W11,whisper-small (base),W11_F05,False
+1,75e032c147,W11,whisper-small (base),W11_F06,False
+1,75e032c147,W11,whisper-small (base),W11_F07,False
+1,75e032c147,W11,whisper-small (base),W11_F08,True
+1,75e032c147,W11,whisper-small (base),W11_F09,False
+1,75e032c147,W11,whisper-small (base),W11_F10,False
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F00,True
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F01,False
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F02,False
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F03,False
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F04,False
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F05,False
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F06,True
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F07,True
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F08,False
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F09,False
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F10,False
+1,5c4ce1625b,W02,whisper-large-v3 (base),W02_F11,False
+1,771b7fec63,W15,oracle (human transcript),W15_F00,False
+1,771b7fec63,W15,oracle (human transcript),W15_F01,True
+1,771b7fec63,W15,oracle (human transcript),W15_F02,True
+1,771b7fec63,W15,oracle (human transcript),W15_F03,True
+1,771b7fec63,W15,oracle (human transcript),W15_F04,True
+1,771b7fec63,W15,oracle (human transcript),W15_F05,False
+1,771b7fec63,W15,oracle (human transcript),W15_F06,False
+1,771b7fec63,W15,oracle (human transcript),W15_F07,False
+1,771b7fec63,W15,oracle (human transcript),W15_F08,False
+1,771b7fec63,W15,oracle (human transcript),W15_F09,True
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F00,False
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F01,True
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F02,True
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F03,False
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F04,True
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F05,True
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F06,False
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F07,False
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F08,True
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F09,False
+1,6a46f3ef7d,W11,whisper-small (ours),W11_F10,True
+1,cb300af7ae,W13,oracle (human transcript),W13_F00,True
+1,cb300af7ae,W13,oracle (human transcript),W13_F01,False
+1,cb300af7ae,W13,oracle (human transcript),W13_F02,True
+1,cb300af7ae,W13,oracle (human transcript),W13_F03,False
+1,cb300af7ae,W13,oracle (human transcript),W13_F04,False
+1,cb300af7ae,W13,oracle (human transcript),W13_F05,False
+1,cb300af7ae,W13,oracle (human transcript),W13_F06,True
+1,cb300af7ae,W13,oracle (human transcript),W13_F07,True
+1,cb300af7ae,W13,oracle (human transcript),W13_F08,False
+1,cb300af7ae,W13,oracle (human transcript),W13_F09,True
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F00,True
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F01,False
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F02,True
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F03,False
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F04,True
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F05,False
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F06,False
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F07,False
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F08,False
+1,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F09,True
+1,c4687ac309,W06,oracle (human transcript),W06_F00,True
+1,c4687ac309,W06,oracle (human transcript),W06_F01,False
+1,c4687ac309,W06,oracle (human transcript),W06_F02,True
+1,c4687ac309,W06,oracle (human transcript),W06_F03,True
+1,c4687ac309,W06,oracle (human transcript),W06_F04,True
+1,c4687ac309,W06,oracle (human transcript),W06_F05,True
+1,c4687ac309,W06,oracle (human transcript),W06_F06,True
+1,c4687ac309,W06,oracle (human transcript),W06_F07,False
+1,c4687ac309,W06,oracle (human transcript),W06_F08,False
+1,c4687ac309,W06,oracle (human transcript),W06_F09,True
+1,c4687ac309,W06,oracle (human transcript),W06_F10,True
+1,f27b40872e,W18,whisper-small (ours),W18_F00,True
+1,f27b40872e,W18,whisper-small (ours),W18_F01,False
+1,f27b40872e,W18,whisper-small (ours),W18_F02,True
+1,f27b40872e,W18,whisper-small (ours),W18_F03,False
+1,f27b40872e,W18,whisper-small (ours),W18_F04,True
+1,f27b40872e,W18,whisper-small (ours),W18_F05,False
+1,f27b40872e,W18,whisper-small (ours),W18_F06,True
+1,f27b40872e,W18,whisper-small (ours),W18_F07,False
+1,f27b40872e,W18,whisper-small (ours),W18_F08,True
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F00,True
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F01,True
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F02,True
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F03,True
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F04,True
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F05,True
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F06,False
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F07,False
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F08,True
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F09,True
+1,06b31f0abf,W20,whisper-large-v3 (base),W20_F10,True
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F00,True
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F01,False
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F02,True
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F03,False
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F04,False
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F05,True
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F06,True
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F07,True
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F08,False
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F09,False
+1,6071d6d471,W12,whisper-large-v3 (base),W12_F10,False
+1,5b25bcc095,W24,oracle (human transcript),W24_F00,False
+1,5b25bcc095,W24,oracle (human transcript),W24_F01,False
+1,5b25bcc095,W24,oracle (human transcript),W24_F02,False
+1,5b25bcc095,W24,oracle (human transcript),W24_F03,True
+1,5b25bcc095,W24,oracle (human transcript),W24_F04,False
+1,5b25bcc095,W24,oracle (human transcript),W24_F05,False
+1,5b25bcc095,W24,oracle (human transcript),W24_F06,True
+1,5b25bcc095,W24,oracle (human transcript),W24_F07,True
+1,5b25bcc095,W24,oracle (human transcript),W24_F08,False
+1,5b25bcc095,W24,oracle (human transcript),W24_F09,True
+1,e260c5cf22,W00,whisper-small (base),W00_F00,False
+1,e260c5cf22,W00,whisper-small (base),W00_F01,False
+1,e260c5cf22,W00,whisper-small (base),W00_F02,False
+1,e260c5cf22,W00,whisper-small (base),W00_F03,False
+1,e260c5cf22,W00,whisper-small (base),W00_F04,False
+1,e260c5cf22,W00,whisper-small (base),W00_F05,False
+1,e260c5cf22,W00,whisper-small (base),W00_F06,False
+1,e260c5cf22,W00,whisper-small (base),W00_F07,False
+1,e260c5cf22,W00,whisper-small (base),W00_F08,False
+1,8947603305,W08,whisper-large-v3 (base),W08_F00,True
+1,8947603305,W08,whisper-large-v3 (base),W08_F01,True
+1,8947603305,W08,whisper-large-v3 (base),W08_F02,False
+1,8947603305,W08,whisper-large-v3 (base),W08_F03,False
+1,8947603305,W08,whisper-large-v3 (base),W08_F04,True
+1,8947603305,W08,whisper-large-v3 (base),W08_F05,True
+1,8947603305,W08,whisper-large-v3 (base),W08_F06,False
+1,8947603305,W08,whisper-large-v3 (base),W08_F07,True
+1,8947603305,W08,whisper-large-v3 (base),W08_F08,False
+1,8947603305,W08,whisper-large-v3 (base),W08_F09,False
+1,8947603305,W08,whisper-large-v3 (base),W08_F10,True
+1,2f1dfa6778,W05,whisper-small (ours),W05_F00,True
+1,2f1dfa6778,W05,whisper-small (ours),W05_F01,False
+1,2f1dfa6778,W05,whisper-small (ours),W05_F02,False
+1,2f1dfa6778,W05,whisper-small (ours),W05_F03,False
+1,2f1dfa6778,W05,whisper-small (ours),W05_F04,True
+1,2f1dfa6778,W05,whisper-small (ours),W05_F05,False
+1,2f1dfa6778,W05,whisper-small (ours),W05_F06,False
+1,2f1dfa6778,W05,whisper-small (ours),W05_F07,False
+1,2f1dfa6778,W05,whisper-small (ours),W05_F08,False
+1,2f1dfa6778,W05,whisper-small (ours),W05_F09,False
+1,2f1dfa6778,W05,whisper-small (ours),W05_F10,False
+1,2f1dfa6778,W05,whisper-small (ours),W05_F11,False
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F00,False
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F01,False
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F02,False
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F03,False
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F04,False
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F05,True
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F06,False
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F07,False
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F08,True
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F09,True
+1,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F10,False
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F00,False
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F01,True
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F02,True
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F03,False
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F04,True
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F05,True
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F06,False
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F07,False
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F08,True
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F09,True
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F10,False
+1,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F11,False
+1,f9f7dd2c19,W06,whisper-small (base),W06_F00,True
+1,f9f7dd2c19,W06,whisper-small (base),W06_F01,True
+1,f9f7dd2c19,W06,whisper-small (base),W06_F02,True
+1,f9f7dd2c19,W06,whisper-small (base),W06_F03,True
+1,f9f7dd2c19,W06,whisper-small (base),W06_F04,True
+1,f9f7dd2c19,W06,whisper-small (base),W06_F05,True
+1,f9f7dd2c19,W06,whisper-small (base),W06_F06,False
+1,f9f7dd2c19,W06,whisper-small (base),W06_F07,False
+1,f9f7dd2c19,W06,whisper-small (base),W06_F08,False
+1,f9f7dd2c19,W06,whisper-small (base),W06_F09,False
+1,f9f7dd2c19,W06,whisper-small (base),W06_F10,True
+1,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F00,True
+1,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F01,True
+1,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F02,False
+1,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F03,False
+1,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F04,True
+1,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F05,False
+1,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F06,True
+1,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F07,True
+1,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F08,False
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F00,True
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F01,True
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F02,True
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F03,True
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F04,True
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F05,False
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F06,False
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F07,False
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F08,False
+1,cdf12d9b7b,W03,whisper-small (ours),W03_F09,False
+1,ada7836b81,W09,oracle (human transcript),W09_F00,True
+1,ada7836b81,W09,oracle (human transcript),W09_F01,False
+1,ada7836b81,W09,oracle (human transcript),W09_F02,False
+1,ada7836b81,W09,oracle (human transcript),W09_F03,False
+1,ada7836b81,W09,oracle (human transcript),W09_F04,True
+1,ada7836b81,W09,oracle (human transcript),W09_F05,False
+1,ada7836b81,W09,oracle (human transcript),W09_F06,False
+1,ada7836b81,W09,oracle (human transcript),W09_F07,True
+1,ada7836b81,W09,oracle (human transcript),W09_F08,False
+1,ada7836b81,W09,oracle (human transcript),W09_F09,True
+1,8ce525f970,W21,oracle (human transcript),W21_F00,True
+1,8ce525f970,W21,oracle (human transcript),W21_F01,False
+1,8ce525f970,W21,oracle (human transcript),W21_F02,False
+1,8ce525f970,W21,oracle (human transcript),W21_F03,False
+1,8ce525f970,W21,oracle (human transcript),W21_F04,False
+1,8ce525f970,W21,oracle (human transcript),W21_F05,False
+1,8ce525f970,W21,oracle (human transcript),W21_F06,False
+1,8ce525f970,W21,oracle (human transcript),W21_F07,True
+1,8ce525f970,W21,oracle (human transcript),W21_F08,False
+1,8ce525f970,W21,oracle (human transcript),W21_F09,False
+1,8ce525f970,W21,oracle (human transcript),W21_F10,False
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F00,True
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F01,False
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F02,True
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F03,True
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F04,True
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F05,False
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F06,True
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F07,False
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F08,False
+1,aba9e4d206,W13,whisper-large-v3 (base),W13_F09,True
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F00,False
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F01,False
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F02,False
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F03,True
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F04,False
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F05,False
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F06,False
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F07,True
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F08,True
+1,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F09,True
+1,3e5037a16e,W13,whisper-small (ours),W13_F00,True
+1,3e5037a16e,W13,whisper-small (ours),W13_F01,False
+1,3e5037a16e,W13,whisper-small (ours),W13_F02,False
+1,3e5037a16e,W13,whisper-small (ours),W13_F03,True
+1,3e5037a16e,W13,whisper-small (ours),W13_F04,False
+1,3e5037a16e,W13,whisper-small (ours),W13_F05,False
+1,3e5037a16e,W13,whisper-small (ours),W13_F06,False
+1,3e5037a16e,W13,whisper-small (ours),W13_F07,False
+1,3e5037a16e,W13,whisper-small (ours),W13_F08,False
+1,3e5037a16e,W13,whisper-small (ours),W13_F09,True
+1,dcb84eb280,W08,whisper-small (base),W08_F00,False
+1,dcb84eb280,W08,whisper-small (base),W08_F01,True
+1,dcb84eb280,W08,whisper-small (base),W08_F02,False
+1,dcb84eb280,W08,whisper-small (base),W08_F03,False
+1,dcb84eb280,W08,whisper-small (base),W08_F04,True
+1,dcb84eb280,W08,whisper-small (base),W08_F05,True
+1,dcb84eb280,W08,whisper-small (base),W08_F06,False
+1,dcb84eb280,W08,whisper-small (base),W08_F07,False
+1,dcb84eb280,W08,whisper-small (base),W08_F08,False
+1,dcb84eb280,W08,whisper-small (base),W08_F09,False
+1,dcb84eb280,W08,whisper-small (base),W08_F10,False
+1,bb369a6375,W07,whisper-small (ours),W07_F00,False
+1,bb369a6375,W07,whisper-small (ours),W07_F01,False
+1,bb369a6375,W07,whisper-small (ours),W07_F02,False
+1,bb369a6375,W07,whisper-small (ours),W07_F03,True
+1,bb369a6375,W07,whisper-small (ours),W07_F04,True
+1,bb369a6375,W07,whisper-small (ours),W07_F05,False
+1,bb369a6375,W07,whisper-small (ours),W07_F06,False
+1,bb369a6375,W07,whisper-small (ours),W07_F07,False
+1,bb369a6375,W07,whisper-small (ours),W07_F08,False
+1,bb369a6375,W07,whisper-small (ours),W07_F09,False
+1,2acbeeb32d,W01,oracle (human transcript),W01_F00,False
+1,2acbeeb32d,W01,oracle (human transcript),W01_F01,True
+1,2acbeeb32d,W01,oracle (human transcript),W01_F02,True
+1,2acbeeb32d,W01,oracle (human transcript),W01_F03,False
+1,2acbeeb32d,W01,oracle (human transcript),W01_F04,False
+1,2acbeeb32d,W01,oracle (human transcript),W01_F05,False
+1,2acbeeb32d,W01,oracle (human transcript),W01_F06,True
+1,2acbeeb32d,W01,oracle (human transcript),W01_F07,False
+1,2acbeeb32d,W01,oracle (human transcript),W01_F08,False
+1,2acbeeb32d,W01,oracle (human transcript),W01_F09,False
+1,2acbeeb32d,W01,oracle (human transcript),W01_F10,False
+1,2acbeeb32d,W01,oracle (human transcript),W01_F11,True
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F00,False
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F01,True
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F02,False
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F03,False
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F04,True
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F05,True
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F06,False
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F07,False
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F08,True
+1,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F09,True
+1,43867d4e92,W17,whisper-small (base),W17_F00,False
+1,43867d4e92,W17,whisper-small (base),W17_F01,True
+1,43867d4e92,W17,whisper-small (base),W17_F02,False
+1,43867d4e92,W17,whisper-small (base),W17_F03,True
+1,43867d4e92,W17,whisper-small (base),W17_F04,True
+1,43867d4e92,W17,whisper-small (base),W17_F05,False
+1,43867d4e92,W17,whisper-small (base),W17_F06,False
+1,43867d4e92,W17,whisper-small (base),W17_F07,False
+1,43867d4e92,W17,whisper-small (base),W17_F08,True
+1,0e83b1c20d,W00,oracle (human transcript),W00_F00,True
+1,0e83b1c20d,W00,oracle (human transcript),W00_F01,False
+1,0e83b1c20d,W00,oracle (human transcript),W00_F02,False
+1,0e83b1c20d,W00,oracle (human transcript),W00_F03,False
+1,0e83b1c20d,W00,oracle (human transcript),W00_F04,False
+1,0e83b1c20d,W00,oracle (human transcript),W00_F05,False
+1,0e83b1c20d,W00,oracle (human transcript),W00_F06,True
+1,0e83b1c20d,W00,oracle (human transcript),W00_F07,False
+1,0e83b1c20d,W00,oracle (human transcript),W00_F08,False
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F00,False
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F01,False
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F02,False
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F03,True
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F04,False
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F05,False
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F06,True
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F07,False
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F08,False
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F09,True
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F10,True
+1,b54e38db35,W22,whisper-large-v3 (base),W22_F11,False
+1,4b84a9ce1d,W23,whisper-small (base),W23_F00,False
+1,4b84a9ce1d,W23,whisper-small (base),W23_F01,True
+1,4b84a9ce1d,W23,whisper-small (base),W23_F02,False
+1,4b84a9ce1d,W23,whisper-small (base),W23_F03,True
+1,4b84a9ce1d,W23,whisper-small (base),W23_F04,False
+1,4b84a9ce1d,W23,whisper-small (base),W23_F05,True
+1,4b84a9ce1d,W23,whisper-small (base),W23_F06,True
+1,4b84a9ce1d,W23,whisper-small (base),W23_F07,False
+1,4b84a9ce1d,W23,whisper-small (base),W23_F08,False
+1,a929c1641b,W15,whisper-small (ours),W15_F00,False
+1,a929c1641b,W15,whisper-small (ours),W15_F01,True
+1,a929c1641b,W15,whisper-small (ours),W15_F02,True
+1,a929c1641b,W15,whisper-small (ours),W15_F03,False
+1,a929c1641b,W15,whisper-small (ours),W15_F04,True
+1,a929c1641b,W15,whisper-small (ours),W15_F05,False
+1,a929c1641b,W15,whisper-small (ours),W15_F06,False
+1,a929c1641b,W15,whisper-small (ours),W15_F07,False
+1,a929c1641b,W15,whisper-small (ours),W15_F08,False
+1,a929c1641b,W15,whisper-small (ours),W15_F09,True
+1,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F00,True
+1,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F01,False
+1,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F02,False
+1,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F03,False
+1,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F04,False
+1,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F05,True
+1,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F06,True
+1,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F07,True
+1,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F08,False
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F00,True
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F01,False
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F02,True
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F03,True
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F04,True
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F05,True
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F06,True
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F07,True
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F08,False
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F09,True
+1,a4c3f50a3d,W06,whisper-small (ours),W06_F10,True
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F00,True
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F01,False
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F02,False
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F03,False
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F04,False
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F05,True
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F06,True
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F07,True
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F08,False
+1,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F09,True
+1,8000fa83e3,W17,whisper-small (ours),W17_F00,True
+1,8000fa83e3,W17,whisper-small (ours),W17_F01,False
+1,8000fa83e3,W17,whisper-small (ours),W17_F02,False
+1,8000fa83e3,W17,whisper-small (ours),W17_F03,True
+1,8000fa83e3,W17,whisper-small (ours),W17_F04,True
+1,8000fa83e3,W17,whisper-small (ours),W17_F05,False
+1,8000fa83e3,W17,whisper-small (ours),W17_F06,True
+1,8000fa83e3,W17,whisper-small (ours),W17_F07,False
+1,8000fa83e3,W17,whisper-small (ours),W17_F08,False
+1,e26b7ef36c,W05,oracle (human transcript),W05_F00,True
+1,e26b7ef36c,W05,oracle (human transcript),W05_F01,True
+1,e26b7ef36c,W05,oracle (human transcript),W05_F02,False
+1,e26b7ef36c,W05,oracle (human transcript),W05_F03,False
+1,e26b7ef36c,W05,oracle (human transcript),W05_F04,False
+1,e26b7ef36c,W05,oracle (human transcript),W05_F05,False
+1,e26b7ef36c,W05,oracle (human transcript),W05_F06,False
+1,e26b7ef36c,W05,oracle (human transcript),W05_F07,False
+1,e26b7ef36c,W05,oracle (human transcript),W05_F08,False
+1,e26b7ef36c,W05,oracle (human transcript),W05_F09,True
+1,e26b7ef36c,W05,oracle (human transcript),W05_F10,False
+1,e26b7ef36c,W05,oracle (human transcript),W05_F11,True
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F00,True
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F01,False
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F02,False
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F03,True
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F04,True
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F05,False
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F06,False
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F07,True
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F08,False
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F09,False
+1,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F10,False
+1,19824909f2,W05,whisper-small (base),W05_F00,True
+1,19824909f2,W05,whisper-small (base),W05_F01,True
+1,19824909f2,W05,whisper-small (base),W05_F02,False
+1,19824909f2,W05,whisper-small (base),W05_F03,False
+1,19824909f2,W05,whisper-small (base),W05_F04,False
+1,19824909f2,W05,whisper-small (base),W05_F05,True
+1,19824909f2,W05,whisper-small (base),W05_F06,False
+1,19824909f2,W05,whisper-small (base),W05_F07,False
+1,19824909f2,W05,whisper-small (base),W05_F08,False
+1,19824909f2,W05,whisper-small (base),W05_F09,True
+1,19824909f2,W05,whisper-small (base),W05_F10,False
+1,19824909f2,W05,whisper-small (base),W05_F11,False
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F00,False
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F01,False
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F02,False
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F03,False
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F04,True
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F05,False
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F06,True
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F07,False
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F08,True
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F09,False
+1,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F10,True
+1,0a40db7049,W12,whisper-small (base),W12_F00,False
+1,0a40db7049,W12,whisper-small (base),W12_F01,False
+1,0a40db7049,W12,whisper-small (base),W12_F02,False
+1,0a40db7049,W12,whisper-small (base),W12_F03,True
+1,0a40db7049,W12,whisper-small (base),W12_F04,False
+1,0a40db7049,W12,whisper-small (base),W12_F05,True
+1,0a40db7049,W12,whisper-small (base),W12_F06,True
+1,0a40db7049,W12,whisper-small (base),W12_F07,True
+1,0a40db7049,W12,whisper-small (base),W12_F08,False
+1,0a40db7049,W12,whisper-small (base),W12_F09,False
+1,0a40db7049,W12,whisper-small (base),W12_F10,False
+1,5af4244d53,W16,oracle (human transcript),W16_F00,False
+1,5af4244d53,W16,oracle (human transcript),W16_F01,True
+1,5af4244d53,W16,oracle (human transcript),W16_F02,True
+1,5af4244d53,W16,oracle (human transcript),W16_F03,False
+1,5af4244d53,W16,oracle (human transcript),W16_F04,False
+1,5af4244d53,W16,oracle (human transcript),W16_F05,False
+1,5af4244d53,W16,oracle (human transcript),W16_F06,True
+1,5af4244d53,W16,oracle (human transcript),W16_F07,True
+1,5af4244d53,W16,oracle (human transcript),W16_F08,True
+1,5af4244d53,W16,oracle (human transcript),W16_F09,False
+1,e46222c72e,W02,oracle (human transcript),W02_F00,True
+1,e46222c72e,W02,oracle (human transcript),W02_F01,True
+1,e46222c72e,W02,oracle (human transcript),W02_F02,False
+1,e46222c72e,W02,oracle (human transcript),W02_F03,False
+1,e46222c72e,W02,oracle (human transcript),W02_F04,False
+1,e46222c72e,W02,oracle (human transcript),W02_F05,False
+1,e46222c72e,W02,oracle (human transcript),W02_F06,False
+1,e46222c72e,W02,oracle (human transcript),W02_F07,False
+1,e46222c72e,W02,oracle (human transcript),W02_F08,False
+1,e46222c72e,W02,oracle (human transcript),W02_F09,False
+1,e46222c72e,W02,oracle (human transcript),W02_F10,False
+1,e46222c72e,W02,oracle (human transcript),W02_F11,False
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F00,True
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F01,False
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F02,False
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F03,True
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F04,True
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F05,False
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F06,True
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F07,False
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F08,False
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F09,True
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F10,False
+1,2e1b777f67,W05,whisper-large-v3 (base),W05_F11,False
+1,ce93b7eb0f,W21,whisper-small (base),W21_F00,True
+1,ce93b7eb0f,W21,whisper-small (base),W21_F01,False
+1,ce93b7eb0f,W21,whisper-small (base),W21_F02,False
+1,ce93b7eb0f,W21,whisper-small (base),W21_F03,False
+1,ce93b7eb0f,W21,whisper-small (base),W21_F04,False
+1,ce93b7eb0f,W21,whisper-small (base),W21_F05,True
+1,ce93b7eb0f,W21,whisper-small (base),W21_F06,False
+1,ce93b7eb0f,W21,whisper-small (base),W21_F07,False
+1,ce93b7eb0f,W21,whisper-small (base),W21_F08,False
+1,ce93b7eb0f,W21,whisper-small (base),W21_F09,False
+1,ce93b7eb0f,W21,whisper-small (base),W21_F10,False
+1,242ab7a1df,W20,whisper-small (ours),W20_F00,True
+1,242ab7a1df,W20,whisper-small (ours),W20_F01,True
+1,242ab7a1df,W20,whisper-small (ours),W20_F02,True
+1,242ab7a1df,W20,whisper-small (ours),W20_F03,False
+1,242ab7a1df,W20,whisper-small (ours),W20_F04,True
+1,242ab7a1df,W20,whisper-small (ours),W20_F05,True
+1,242ab7a1df,W20,whisper-small (ours),W20_F06,True
+1,242ab7a1df,W20,whisper-small (ours),W20_F07,True
+1,242ab7a1df,W20,whisper-small (ours),W20_F08,True
+1,242ab7a1df,W20,whisper-small (ours),W20_F09,True
+1,242ab7a1df,W20,whisper-small (ours),W20_F10,True
+1,c10b56978f,W14,whisper-small (base),W14_F00,False
+1,c10b56978f,W14,whisper-small (base),W14_F01,False
+1,c10b56978f,W14,whisper-small (base),W14_F02,False
+1,c10b56978f,W14,whisper-small (base),W14_F03,True
+1,c10b56978f,W14,whisper-small (base),W14_F04,False
+1,c10b56978f,W14,whisper-small (base),W14_F05,False
+1,c10b56978f,W14,whisper-small (base),W14_F06,False
+1,c10b56978f,W14,whisper-small (base),W14_F07,True
+1,c10b56978f,W14,whisper-small (base),W14_F08,False
+1,c10b56978f,W14,whisper-small (base),W14_F09,False
+1,61f64ea762,W04,whisper-small (ours),W04_F00,False
+1,61f64ea762,W04,whisper-small (ours),W04_F01,True
+1,61f64ea762,W04,whisper-small (ours),W04_F02,True
+1,61f64ea762,W04,whisper-small (ours),W04_F03,False
+1,61f64ea762,W04,whisper-small (ours),W04_F04,False
+1,61f64ea762,W04,whisper-small (ours),W04_F05,False
+1,61f64ea762,W04,whisper-small (ours),W04_F06,False
+1,61f64ea762,W04,whisper-small (ours),W04_F07,False
+1,61f64ea762,W04,whisper-small (ours),W04_F08,False
+1,61f64ea762,W04,whisper-small (ours),W04_F09,True
+1,61f64ea762,W04,whisper-small (ours),W04_F10,False
+1,61f64ea762,W04,whisper-small (ours),W04_F11,False
+1,d01f2630b9,W02,whisper-small (ours),W02_F00,True
+1,d01f2630b9,W02,whisper-small (ours),W02_F01,True
+1,d01f2630b9,W02,whisper-small (ours),W02_F02,False
+1,d01f2630b9,W02,whisper-small (ours),W02_F03,True
+1,d01f2630b9,W02,whisper-small (ours),W02_F04,False
+1,d01f2630b9,W02,whisper-small (ours),W02_F05,True
+1,d01f2630b9,W02,whisper-small (ours),W02_F06,False
+1,d01f2630b9,W02,whisper-small (ours),W02_F07,False
+1,d01f2630b9,W02,whisper-small (ours),W02_F08,True
+1,d01f2630b9,W02,whisper-small (ours),W02_F09,True
+1,d01f2630b9,W02,whisper-small (ours),W02_F10,True
+1,d01f2630b9,W02,whisper-small (ours),W02_F11,True
+1,6bc92eda27,W17,whisper-large-v3 (base),W17_F00,True
+1,6bc92eda27,W17,whisper-large-v3 (base),W17_F01,False
+1,6bc92eda27,W17,whisper-large-v3 (base),W17_F02,True
+1,6bc92eda27,W17,whisper-large-v3 (base),W17_F03,True
+1,6bc92eda27,W17,whisper-large-v3 (base),W17_F04,False
+1,6bc92eda27,W17,whisper-large-v3 (base),W17_F05,False
+1,6bc92eda27,W17,whisper-large-v3 (base),W17_F06,False
+1,6bc92eda27,W17,whisper-large-v3 (base),W17_F07,False
+1,6bc92eda27,W17,whisper-large-v3 (base),W17_F08,False
+1,568c002eee,W21,whisper-small (ours),W21_F00,True
+1,568c002eee,W21,whisper-small (ours),W21_F01,False
+1,568c002eee,W21,whisper-small (ours),W21_F02,True
+1,568c002eee,W21,whisper-small (ours),W21_F03,True
+1,568c002eee,W21,whisper-small (ours),W21_F04,True
+1,568c002eee,W21,whisper-small (ours),W21_F05,True
+1,568c002eee,W21,whisper-small (ours),W21_F06,False
+1,568c002eee,W21,whisper-small (ours),W21_F07,False
+1,568c002eee,W21,whisper-small (ours),W21_F08,False
+1,568c002eee,W21,whisper-small (ours),W21_F09,False
+1,568c002eee,W21,whisper-small (ours),W21_F10,False
+2,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F00,True
+2,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F01,False
+2,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F02,True
+2,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F03,False
+2,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F04,True
+2,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F05,True
+2,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F06,False
+2,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F07,False
+2,0c2d58d027,W18,"Trelis (large-v3, Hinglish)",W18_F08,True
+2,8947603305,W08,whisper-large-v3 (base),W08_F00,True
+2,8947603305,W08,whisper-large-v3 (base),W08_F01,True
+2,8947603305,W08,whisper-large-v3 (base),W08_F02,False
+2,8947603305,W08,whisper-large-v3 (base),W08_F03,False
+2,8947603305,W08,whisper-large-v3 (base),W08_F04,False
+2,8947603305,W08,whisper-large-v3 (base),W08_F05,True
+2,8947603305,W08,whisper-large-v3 (base),W08_F06,False
+2,8947603305,W08,whisper-large-v3 (base),W08_F07,True
+2,8947603305,W08,whisper-large-v3 (base),W08_F08,False
+2,8947603305,W08,whisper-large-v3 (base),W08_F09,False
+2,8947603305,W08,whisper-large-v3 (base),W08_F10,True
+2,6790a5032e,W20,oracle (human transcript),W20_F00,True
+2,6790a5032e,W20,oracle (human transcript),W20_F01,False
+2,6790a5032e,W20,oracle (human transcript),W20_F02,True
+2,6790a5032e,W20,oracle (human transcript),W20_F03,True
+2,6790a5032e,W20,oracle (human transcript),W20_F04,True
+2,6790a5032e,W20,oracle (human transcript),W20_F05,True
+2,6790a5032e,W20,oracle (human transcript),W20_F06,True
+2,6790a5032e,W20,oracle (human transcript),W20_F07,False
+2,6790a5032e,W20,oracle (human transcript),W20_F08,True
+2,6790a5032e,W20,oracle (human transcript),W20_F09,True
+2,6790a5032e,W20,oracle (human transcript),W20_F10,True
+2,8ce525f970,W21,oracle (human transcript),W21_F00,True
+2,8ce525f970,W21,oracle (human transcript),W21_F01,False
+2,8ce525f970,W21,oracle (human transcript),W21_F02,False
+2,8ce525f970,W21,oracle (human transcript),W21_F03,False
+2,8ce525f970,W21,oracle (human transcript),W21_F04,False
+2,8ce525f970,W21,oracle (human transcript),W21_F05,False
+2,8ce525f970,W21,oracle (human transcript),W21_F06,False
+2,8ce525f970,W21,oracle (human transcript),W21_F07,False
+2,8ce525f970,W21,oracle (human transcript),W21_F08,False
+2,8ce525f970,W21,oracle (human transcript),W21_F09,False
+2,8ce525f970,W21,oracle (human transcript),W21_F10,False
+2,242ab7a1df,W20,whisper-small (ours),W20_F00,True
+2,242ab7a1df,W20,whisper-small (ours),W20_F01,True
+2,242ab7a1df,W20,whisper-small (ours),W20_F02,True
+2,242ab7a1df,W20,whisper-small (ours),W20_F03,False
+2,242ab7a1df,W20,whisper-small (ours),W20_F04,True
+2,242ab7a1df,W20,whisper-small (ours),W20_F05,True
+2,242ab7a1df,W20,whisper-small (ours),W20_F06,True
+2,242ab7a1df,W20,whisper-small (ours),W20_F07,True
+2,242ab7a1df,W20,whisper-small (ours),W20_F08,True
+2,242ab7a1df,W20,whisper-small (ours),W20_F09,True
+2,242ab7a1df,W20,whisper-small (ours),W20_F10,True
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F00,False
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F01,True
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F02,False
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F03,False
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F04,False
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F05,False
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F06,False
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F07,False
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F08,True
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F09,False
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F10,False
+2,eabb3b0e1f,W01,whisper-large-v3 (base),W01_F11,True
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F00,True
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F01,True
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F02,True
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F03,False
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F04,True
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F05,True
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F06,True
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F07,False
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F08,False
+2,8b78b042ab,W09,whisper-large-v3 (base),W09_F09,True
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F00,False
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F01,False
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F02,False
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F03,False
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F04,False
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F05,False
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F06,True
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F07,False
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F08,True
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F09,True
+2,472e4cdb3f,W11,whisper-large-v3 (base),W11_F10,False
+2,d22a75aa6d,W18,whisper-small (base),W18_F00,True
+2,d22a75aa6d,W18,whisper-small (base),W18_F01,True
+2,d22a75aa6d,W18,whisper-small (base),W18_F02,True
+2,d22a75aa6d,W18,whisper-small (base),W18_F03,False
+2,d22a75aa6d,W18,whisper-small (base),W18_F04,False
+2,d22a75aa6d,W18,whisper-small (base),W18_F05,False
+2,d22a75aa6d,W18,whisper-small (base),W18_F06,False
+2,d22a75aa6d,W18,whisper-small (base),W18_F07,False
+2,d22a75aa6d,W18,whisper-small (base),W18_F08,True
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F00,True
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F01,False
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F02,False
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F03,False
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F04,False
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F05,True
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F06,False
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F07,True
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F08,False
+2,8b693241e4,W24,whisper-large-v3 (base),W24_F09,True
+2,e26b7ef36c,W05,oracle (human transcript),W05_F00,True
+2,e26b7ef36c,W05,oracle (human transcript),W05_F01,True
+2,e26b7ef36c,W05,oracle (human transcript),W05_F02,False
+2,e26b7ef36c,W05,oracle (human transcript),W05_F03,False
+2,e26b7ef36c,W05,oracle (human transcript),W05_F04,False
+2,e26b7ef36c,W05,oracle (human transcript),W05_F05,False
+2,e26b7ef36c,W05,oracle (human transcript),W05_F06,False
+2,e26b7ef36c,W05,oracle (human transcript),W05_F07,False
+2,e26b7ef36c,W05,oracle (human transcript),W05_F08,False
+2,e26b7ef36c,W05,oracle (human transcript),W05_F09,True
+2,e26b7ef36c,W05,oracle (human transcript),W05_F10,True
+2,e26b7ef36c,W05,oracle (human transcript),W05_F11,True
+2,012797f867,W02,whisper-small (base),W02_F00,False
+2,012797f867,W02,whisper-small (base),W02_F01,False
+2,012797f867,W02,whisper-small (base),W02_F02,True
+2,012797f867,W02,whisper-small (base),W02_F03,False
+2,012797f867,W02,whisper-small (base),W02_F04,False
+2,012797f867,W02,whisper-small (base),W02_F05,False
+2,012797f867,W02,whisper-small (base),W02_F06,True
+2,012797f867,W02,whisper-small (base),W02_F07,False
+2,012797f867,W02,whisper-small (base),W02_F08,False
+2,012797f867,W02,whisper-small (base),W02_F09,False
+2,012797f867,W02,whisper-small (base),W02_F10,False
+2,012797f867,W02,whisper-small (base),W02_F11,False
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F00,False
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F01,False
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F02,False
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F03,False
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F04,False
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F05,False
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F06,False
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F07,False
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F08,True
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F09,True
+2,9493876f0d,W11,"Trelis (large-v3, Hinglish)",W11_F10,False
+2,efc9c8f3ac,W18,oracle (human transcript),W18_F00,True
+2,efc9c8f3ac,W18,oracle (human transcript),W18_F01,True
+2,efc9c8f3ac,W18,oracle (human transcript),W18_F02,True
+2,efc9c8f3ac,W18,oracle (human transcript),W18_F03,False
+2,efc9c8f3ac,W18,oracle (human transcript),W18_F04,True
+2,efc9c8f3ac,W18,oracle (human transcript),W18_F05,True
+2,efc9c8f3ac,W18,oracle (human transcript),W18_F06,True
+2,efc9c8f3ac,W18,oracle (human transcript),W18_F07,True
+2,efc9c8f3ac,W18,oracle (human transcript),W18_F08,True
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F00,True
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F01,True
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F02,True
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F03,True
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F04,True
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F05,True
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F06,False
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F07,False
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F08,True
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F09,True
+2,06b31f0abf,W20,whisper-large-v3 (base),W20_F10,False
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F00,True
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F01,False
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F02,False
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F03,False
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F04,False
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F05,False
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F06,False
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F07,True
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F08,False
+2,5e7f44791f,W24,"Trelis (large-v3, Hinglish)",W24_F09,True
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F00,False
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F01,True
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F02,False
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F03,False
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F04,False
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F05,True
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F06,False
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F07,False
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F08,True
+2,6e023fcfc7,W16,"Trelis (large-v3, Hinglish)",W16_F09,False
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F00,False
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F01,True
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F02,True
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F03,True
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F04,False
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F05,False
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F06,False
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F07,True
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F08,True
+2,e9c2935289,W15,whisper-large-v3 (base),W15_F09,True
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F00,False
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F01,True
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F02,False
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F03,False
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F04,False
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F05,False
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F06,False
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F07,False
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F08,True
+2,f515ae790d,W10,"Trelis (large-v3, Hinglish)",W10_F09,False
+2,13b0d145d2,W04,whisper-small (base),W04_F00,False
+2,13b0d145d2,W04,whisper-small (base),W04_F01,False
+2,13b0d145d2,W04,whisper-small (base),W04_F02,True
+2,13b0d145d2,W04,whisper-small (base),W04_F03,False
+2,13b0d145d2,W04,whisper-small (base),W04_F04,True
+2,13b0d145d2,W04,whisper-small (base),W04_F05,False
+2,13b0d145d2,W04,whisper-small (base),W04_F06,False
+2,13b0d145d2,W04,whisper-small (base),W04_F07,False
+2,13b0d145d2,W04,whisper-small (base),W04_F08,True
+2,13b0d145d2,W04,whisper-small (base),W04_F09,False
+2,13b0d145d2,W04,whisper-small (base),W04_F10,False
+2,13b0d145d2,W04,whisper-small (base),W04_F11,False
+2,3e5085c072,W16,whisper-small (base),W16_F00,False
+2,3e5085c072,W16,whisper-small (base),W16_F01,True
+2,3e5085c072,W16,whisper-small (base),W16_F02,False
+2,3e5085c072,W16,whisper-small (base),W16_F03,False
+2,3e5085c072,W16,whisper-small (base),W16_F04,False
+2,3e5085c072,W16,whisper-small (base),W16_F05,False
+2,3e5085c072,W16,whisper-small (base),W16_F06,False
+2,3e5085c072,W16,whisper-small (base),W16_F07,False
+2,3e5085c072,W16,whisper-small (base),W16_F08,True
+2,3e5085c072,W16,whisper-small (base),W16_F09,False
+2,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F00,True
+2,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F01,True
+2,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F02,True
+2,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F03,True
+2,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F04,True
+2,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F05,False
+2,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F06,False
+2,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F07,False
+2,2eaf2cad89,W17,"Trelis (large-v3, Hinglish)",W17_F08,False
+2,c4687ac309,W06,oracle (human transcript),W06_F00,True
+2,c4687ac309,W06,oracle (human transcript),W06_F01,False
+2,c4687ac309,W06,oracle (human transcript),W06_F02,True
+2,c4687ac309,W06,oracle (human transcript),W06_F03,True
+2,c4687ac309,W06,oracle (human transcript),W06_F04,True
+2,c4687ac309,W06,oracle (human transcript),W06_F05,True
+2,c4687ac309,W06,oracle (human transcript),W06_F06,True
+2,c4687ac309,W06,oracle (human transcript),W06_F07,False
+2,c4687ac309,W06,oracle (human transcript),W06_F08,False
+2,c4687ac309,W06,oracle (human transcript),W06_F09,False
+2,c4687ac309,W06,oracle (human transcript),W06_F10,True
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F00,False
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F01,False
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F02,False
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F03,True
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F04,False
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F05,False
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F06,True
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F07,False
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F08,False
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F09,True
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F10,True
+2,b54e38db35,W22,whisper-large-v3 (base),W22_F11,False
+2,0887802b27,W16,whisper-small (ours),W16_F00,False
+2,0887802b27,W16,whisper-small (ours),W16_F01,True
+2,0887802b27,W16,whisper-small (ours),W16_F02,True
+2,0887802b27,W16,whisper-small (ours),W16_F03,True
+2,0887802b27,W16,whisper-small (ours),W16_F04,False
+2,0887802b27,W16,whisper-small (ours),W16_F05,False
+2,0887802b27,W16,whisper-small (ours),W16_F06,False
+2,0887802b27,W16,whisper-small (ours),W16_F07,False
+2,0887802b27,W16,whisper-small (ours),W16_F08,True
+2,0887802b27,W16,whisper-small (ours),W16_F09,False
+2,58687ec097,W07,whisper-small (base),W07_F00,True
+2,58687ec097,W07,whisper-small (base),W07_F01,False
+2,58687ec097,W07,whisper-small (base),W07_F02,False
+2,58687ec097,W07,whisper-small (base),W07_F03,True
+2,58687ec097,W07,whisper-small (base),W07_F04,False
+2,58687ec097,W07,whisper-small (base),W07_F05,False
+2,58687ec097,W07,whisper-small (base),W07_F06,False
+2,58687ec097,W07,whisper-small (base),W07_F07,False
+2,58687ec097,W07,whisper-small (base),W07_F08,True
+2,58687ec097,W07,whisper-small (base),W07_F09,False
+2,1adde329c6,W00,whisper-large-v3 (base),W00_F00,True
+2,1adde329c6,W00,whisper-large-v3 (base),W00_F01,False
+2,1adde329c6,W00,whisper-large-v3 (base),W00_F02,False
+2,1adde329c6,W00,whisper-large-v3 (base),W00_F03,False
+2,1adde329c6,W00,whisper-large-v3 (base),W00_F04,False
+2,1adde329c6,W00,whisper-large-v3 (base),W00_F05,True
+2,1adde329c6,W00,whisper-large-v3 (base),W00_F06,True
+2,1adde329c6,W00,whisper-large-v3 (base),W00_F07,False
+2,1adde329c6,W00,whisper-large-v3 (base),W00_F08,False
+2,4fdf42867b,W19,oracle (human transcript),W19_F00,True
+2,4fdf42867b,W19,oracle (human transcript),W19_F01,True
+2,4fdf42867b,W19,oracle (human transcript),W19_F02,True
+2,4fdf42867b,W19,oracle (human transcript),W19_F03,True
+2,4fdf42867b,W19,oracle (human transcript),W19_F04,True
+2,4fdf42867b,W19,oracle (human transcript),W19_F05,False
+2,4fdf42867b,W19,oracle (human transcript),W19_F06,False
+2,4fdf42867b,W19,oracle (human transcript),W19_F07,True
+2,4fdf42867b,W19,oracle (human transcript),W19_F08,True
+2,4fdf42867b,W19,oracle (human transcript),W19_F09,True
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F00,True
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F01,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F02,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F03,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F04,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F05,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F06,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F07,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F08,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F09,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F10,False
+2,c068f41bdc,W02,"Trelis (large-v3, Hinglish)",W02_F11,False
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F00,False
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F01,True
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F02,True
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F03,False
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F04,True
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F05,True
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F06,False
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F07,False
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F08,True
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F09,False
+2,6a46f3ef7d,W11,whisper-small (ours),W11_F10,True
+2,711096c27d,W20,whisper-small (base),W20_F00,True
+2,711096c27d,W20,whisper-small (base),W20_F01,True
+2,711096c27d,W20,whisper-small (base),W20_F02,True
+2,711096c27d,W20,whisper-small (base),W20_F03,False
+2,711096c27d,W20,whisper-small (base),W20_F04,False
+2,711096c27d,W20,whisper-small (base),W20_F05,True
+2,711096c27d,W20,whisper-small (base),W20_F06,False
+2,711096c27d,W20,whisper-small (base),W20_F07,False
+2,711096c27d,W20,whisper-small (base),W20_F08,True
+2,711096c27d,W20,whisper-small (base),W20_F09,True
+2,711096c27d,W20,whisper-small (base),W20_F10,True
+2,a4743c13db,W15,whisper-small (base),W15_F00,False
+2,a4743c13db,W15,whisper-small (base),W15_F01,True
+2,a4743c13db,W15,whisper-small (base),W15_F02,True
+2,a4743c13db,W15,whisper-small (base),W15_F03,False
+2,a4743c13db,W15,whisper-small (base),W15_F04,False
+2,a4743c13db,W15,whisper-small (base),W15_F05,False
+2,a4743c13db,W15,whisper-small (base),W15_F06,False
+2,a4743c13db,W15,whisper-small (base),W15_F07,False
+2,a4743c13db,W15,whisper-small (base),W15_F08,False
+2,a4743c13db,W15,whisper-small (base),W15_F09,True
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F00,False
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F01,True
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F02,True
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F03,False
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F04,True
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F05,True
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F06,False
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F07,False
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F08,True
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F09,True
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F10,False
+2,204f68ca18,W01,"Trelis (large-v3, Hinglish)",W01_F11,True
+2,5b25bcc095,W24,oracle (human transcript),W24_F00,False
+2,5b25bcc095,W24,oracle (human transcript),W24_F01,False
+2,5b25bcc095,W24,oracle (human transcript),W24_F02,False
+2,5b25bcc095,W24,oracle (human transcript),W24_F03,False
+2,5b25bcc095,W24,oracle (human transcript),W24_F04,False
+2,5b25bcc095,W24,oracle (human transcript),W24_F05,False
+2,5b25bcc095,W24,oracle (human transcript),W24_F06,True
+2,5b25bcc095,W24,oracle (human transcript),W24_F07,True
+2,5b25bcc095,W24,oracle (human transcript),W24_F08,False
+2,5b25bcc095,W24,oracle (human transcript),W24_F09,True
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F00,True
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F01,True
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F02,False
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F03,True
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F04,False
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F05,False
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F06,True
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F07,False
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F08,True
+2,1ddd5adfc0,W07,whisper-large-v3 (base),W07_F09,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F00,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F01,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F02,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F03,True
+2,6c0ac95750,W04,oracle (human transcript),W04_F04,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F05,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F06,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F07,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F08,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F09,True
+2,6c0ac95750,W04,oracle (human transcript),W04_F10,False
+2,6c0ac95750,W04,oracle (human transcript),W04_F11,False
+2,0bbfba1788,W24,whisper-small (base),W24_F00,False
+2,0bbfba1788,W24,whisper-small (base),W24_F01,False
+2,0bbfba1788,W24,whisper-small (base),W24_F02,False
+2,0bbfba1788,W24,whisper-small (base),W24_F03,False
+2,0bbfba1788,W24,whisper-small (base),W24_F04,False
+2,0bbfba1788,W24,whisper-small (base),W24_F05,False
+2,0bbfba1788,W24,whisper-small (base),W24_F06,False
+2,0bbfba1788,W24,whisper-small (base),W24_F07,True
+2,0bbfba1788,W24,whisper-small (base),W24_F08,False
+2,0bbfba1788,W24,whisper-small (base),W24_F09,False
+2,1718acdf85,W07,oracle (human transcript),W07_F00,False
+2,1718acdf85,W07,oracle (human transcript),W07_F01,True
+2,1718acdf85,W07,oracle (human transcript),W07_F02,False
+2,1718acdf85,W07,oracle (human transcript),W07_F03,True
+2,1718acdf85,W07,oracle (human transcript),W07_F04,True
+2,1718acdf85,W07,oracle (human transcript),W07_F05,False
+2,1718acdf85,W07,oracle (human transcript),W07_F06,True
+2,1718acdf85,W07,oracle (human transcript),W07_F07,False
+2,1718acdf85,W07,oracle (human transcript),W07_F08,True
+2,1718acdf85,W07,oracle (human transcript),W07_F09,False
+2,43867d4e92,W17,whisper-small (base),W17_F00,False
+2,43867d4e92,W17,whisper-small (base),W17_F01,True
+2,43867d4e92,W17,whisper-small (base),W17_F02,False
+2,43867d4e92,W17,whisper-small (base),W17_F03,True
+2,43867d4e92,W17,whisper-small (base),W17_F04,True
+2,43867d4e92,W17,whisper-small (base),W17_F05,False
+2,43867d4e92,W17,whisper-small (base),W17_F06,False
+2,43867d4e92,W17,whisper-small (base),W17_F07,False
+2,43867d4e92,W17,whisper-small (base),W17_F08,True
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F00,False
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F01,False
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F02,True
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F03,False
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F04,False
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F05,False
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F06,False
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F07,True
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F08,False
+2,a635aa0f28,W14,"Trelis (large-v3, Hinglish)",W14_F09,False
+2,e9a46c2880,W01,whisper-small (base),W01_F00,False
+2,e9a46c2880,W01,whisper-small (base),W01_F01,True
+2,e9a46c2880,W01,whisper-small (base),W01_F02,False
+2,e9a46c2880,W01,whisper-small (base),W01_F03,False
+2,e9a46c2880,W01,whisper-small (base),W01_F04,True
+2,e9a46c2880,W01,whisper-small (base),W01_F05,False
+2,e9a46c2880,W01,whisper-small (base),W01_F06,False
+2,e9a46c2880,W01,whisper-small (base),W01_F07,False
+2,e9a46c2880,W01,whisper-small (base),W01_F08,False
+2,e9a46c2880,W01,whisper-small (base),W01_F09,False
+2,e9a46c2880,W01,whisper-small (base),W01_F10,False
+2,e9a46c2880,W01,whisper-small (base),W01_F11,False
+2,568c002eee,W21,whisper-small (ours),W21_F00,True
+2,568c002eee,W21,whisper-small (ours),W21_F01,False
+2,568c002eee,W21,whisper-small (ours),W21_F02,False
+2,568c002eee,W21,whisper-small (ours),W21_F03,True
+2,568c002eee,W21,whisper-small (ours),W21_F04,True
+2,568c002eee,W21,whisper-small (ours),W21_F05,True
+2,568c002eee,W21,whisper-small (ours),W21_F06,False
+2,568c002eee,W21,whisper-small (ours),W21_F07,False
+2,568c002eee,W21,whisper-small (ours),W21_F08,False
+2,568c002eee,W21,whisper-small (ours),W21_F09,False
+2,568c002eee,W21,whisper-small (ours),W21_F10,False
+2,3e5037a16e,W13,whisper-small (ours),W13_F00,True
+2,3e5037a16e,W13,whisper-small (ours),W13_F01,False
+2,3e5037a16e,W13,whisper-small (ours),W13_F02,False
+2,3e5037a16e,W13,whisper-small (ours),W13_F03,True
+2,3e5037a16e,W13,whisper-small (ours),W13_F04,False
+2,3e5037a16e,W13,whisper-small (ours),W13_F05,False
+2,3e5037a16e,W13,whisper-small (ours),W13_F06,False
+2,3e5037a16e,W13,whisper-small (ours),W13_F07,False
+2,3e5037a16e,W13,whisper-small (ours),W13_F08,False
+2,3e5037a16e,W13,whisper-small (ours),W13_F09,True
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F00,True
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F01,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F02,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F03,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F04,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F05,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F06,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F07,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F08,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F09,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F10,False
+2,5c4ce1625b,W02,whisper-large-v3 (base),W02_F11,False
+2,ae45b29e10,W03,whisper-small (base),W03_F00,False
+2,ae45b29e10,W03,whisper-small (base),W03_F01,False
+2,ae45b29e10,W03,whisper-small (base),W03_F02,False
+2,ae45b29e10,W03,whisper-small (base),W03_F03,False
+2,ae45b29e10,W03,whisper-small (base),W03_F04,False
+2,ae45b29e10,W03,whisper-small (base),W03_F05,False
+2,ae45b29e10,W03,whisper-small (base),W03_F06,False
+2,ae45b29e10,W03,whisper-small (base),W03_F07,False
+2,ae45b29e10,W03,whisper-small (base),W03_F08,False
+2,ae45b29e10,W03,whisper-small (base),W03_F09,False
+2,0a40db7049,W12,whisper-small (base),W12_F00,False
+2,0a40db7049,W12,whisper-small (base),W12_F01,False
+2,0a40db7049,W12,whisper-small (base),W12_F02,False
+2,0a40db7049,W12,whisper-small (base),W12_F03,True
+2,0a40db7049,W12,whisper-small (base),W12_F04,False
+2,0a40db7049,W12,whisper-small (base),W12_F05,False
+2,0a40db7049,W12,whisper-small (base),W12_F06,False
+2,0a40db7049,W12,whisper-small (base),W12_F07,False
+2,0a40db7049,W12,whisper-small (base),W12_F08,True
+2,0a40db7049,W12,whisper-small (base),W12_F09,False
+2,0a40db7049,W12,whisper-small (base),W12_F10,False
+2,6bc92eda27,W17,whisper-large-v3 (base),W17_F00,True
+2,6bc92eda27,W17,whisper-large-v3 (base),W17_F01,False
+2,6bc92eda27,W17,whisper-large-v3 (base),W17_F02,False
+2,6bc92eda27,W17,whisper-large-v3 (base),W17_F03,False
+2,6bc92eda27,W17,whisper-large-v3 (base),W17_F04,False
+2,6bc92eda27,W17,whisper-large-v3 (base),W17_F05,False
+2,6bc92eda27,W17,whisper-large-v3 (base),W17_F06,False
+2,6bc92eda27,W17,whisper-large-v3 (base),W17_F07,False
+2,6bc92eda27,W17,whisper-large-v3 (base),W17_F08,False
+2,fcdde04201,W10,whisper-small (ours),W10_F00,True
+2,fcdde04201,W10,whisper-small (ours),W10_F01,True
+2,fcdde04201,W10,whisper-small (ours),W10_F02,True
+2,fcdde04201,W10,whisper-small (ours),W10_F03,False
+2,fcdde04201,W10,whisper-small (ours),W10_F04,True
+2,fcdde04201,W10,whisper-small (ours),W10_F05,False
+2,fcdde04201,W10,whisper-small (ours),W10_F06,True
+2,fcdde04201,W10,whisper-small (ours),W10_F07,True
+2,fcdde04201,W10,whisper-small (ours),W10_F08,True
+2,fcdde04201,W10,whisper-small (ours),W10_F09,True
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F00,True
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F01,False
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F02,True
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F03,False
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F04,True
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F05,True
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F06,False
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F07,False
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F08,True
+2,17d4e96b15,W03,whisper-large-v3 (base),W03_F09,True
+2,5af4244d53,W16,oracle (human transcript),W16_F00,False
+2,5af4244d53,W16,oracle (human transcript),W16_F01,True
+2,5af4244d53,W16,oracle (human transcript),W16_F02,True
+2,5af4244d53,W16,oracle (human transcript),W16_F03,False
+2,5af4244d53,W16,oracle (human transcript),W16_F04,False
+2,5af4244d53,W16,oracle (human transcript),W16_F05,False
+2,5af4244d53,W16,oracle (human transcript),W16_F06,True
+2,5af4244d53,W16,oracle (human transcript),W16_F07,True
+2,5af4244d53,W16,oracle (human transcript),W16_F08,True
+2,5af4244d53,W16,oracle (human transcript),W16_F09,False
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F00,True
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F01,True
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F02,True
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F03,True
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F04,False
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F05,True
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F06,True
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F07,True
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F08,False
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F09,False
+2,fff3ca9394,W12,"Trelis (large-v3, Hinglish)",W12_F10,False
+2,96e04492df,W21,whisper-large-v3 (base),W21_F00,True
+2,96e04492df,W21,whisper-large-v3 (base),W21_F01,False
+2,96e04492df,W21,whisper-large-v3 (base),W21_F02,False
+2,96e04492df,W21,whisper-large-v3 (base),W21_F03,True
+2,96e04492df,W21,whisper-large-v3 (base),W21_F04,False
+2,96e04492df,W21,whisper-large-v3 (base),W21_F05,True
+2,96e04492df,W21,whisper-large-v3 (base),W21_F06,True
+2,96e04492df,W21,whisper-large-v3 (base),W21_F07,False
+2,96e04492df,W21,whisper-large-v3 (base),W21_F08,False
+2,96e04492df,W21,whisper-large-v3 (base),W21_F09,False
+2,96e04492df,W21,whisper-large-v3 (base),W21_F10,False
+2,65874cd7df,W11,oracle (human transcript),W11_F00,False
+2,65874cd7df,W11,oracle (human transcript),W11_F01,True
+2,65874cd7df,W11,oracle (human transcript),W11_F02,False
+2,65874cd7df,W11,oracle (human transcript),W11_F03,False
+2,65874cd7df,W11,oracle (human transcript),W11_F04,True
+2,65874cd7df,W11,oracle (human transcript),W11_F05,False
+2,65874cd7df,W11,oracle (human transcript),W11_F06,True
+2,65874cd7df,W11,oracle (human transcript),W11_F07,False
+2,65874cd7df,W11,oracle (human transcript),W11_F08,True
+2,65874cd7df,W11,oracle (human transcript),W11_F09,True
+2,65874cd7df,W11,oracle (human transcript),W11_F10,True
+2,b98821fa18,W22,whisper-small (base),W22_F00,False
+2,b98821fa18,W22,whisper-small (base),W22_F01,False
+2,b98821fa18,W22,whisper-small (base),W22_F02,False
+2,b98821fa18,W22,whisper-small (base),W22_F03,False
+2,b98821fa18,W22,whisper-small (base),W22_F04,False
+2,b98821fa18,W22,whisper-small (base),W22_F05,False
+2,b98821fa18,W22,whisper-small (base),W22_F06,False
+2,b98821fa18,W22,whisper-small (base),W22_F07,False
+2,b98821fa18,W22,whisper-small (base),W22_F08,False
+2,b98821fa18,W22,whisper-small (base),W22_F09,False
+2,b98821fa18,W22,whisper-small (base),W22_F10,False
+2,b98821fa18,W22,whisper-small (base),W22_F11,False
+2,4b84a9ce1d,W23,whisper-small (base),W23_F00,False
+2,4b84a9ce1d,W23,whisper-small (base),W23_F01,True
+2,4b84a9ce1d,W23,whisper-small (base),W23_F02,False
+2,4b84a9ce1d,W23,whisper-small (base),W23_F03,True
+2,4b84a9ce1d,W23,whisper-small (base),W23_F04,False
+2,4b84a9ce1d,W23,whisper-small (base),W23_F05,True
+2,4b84a9ce1d,W23,whisper-small (base),W23_F06,True
+2,4b84a9ce1d,W23,whisper-small (base),W23_F07,False
+2,4b84a9ce1d,W23,whisper-small (base),W23_F08,False
+2,86b07b09c9,W10,whisper-small (base),W10_F00,False
+2,86b07b09c9,W10,whisper-small (base),W10_F01,False
+2,86b07b09c9,W10,whisper-small (base),W10_F02,False
+2,86b07b09c9,W10,whisper-small (base),W10_F03,False
+2,86b07b09c9,W10,whisper-small (base),W10_F04,False
+2,86b07b09c9,W10,whisper-small (base),W10_F05,False
+2,86b07b09c9,W10,whisper-small (base),W10_F06,False
+2,86b07b09c9,W10,whisper-small (base),W10_F07,False
+2,86b07b09c9,W10,whisper-small (base),W10_F08,False
+2,86b07b09c9,W10,whisper-small (base),W10_F09,True
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F00,True
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F01,False
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F02,True
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F03,False
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F04,True
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F05,True
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F06,False
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F07,False
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F08,False
+2,d6d5becf83,W19,"Trelis (large-v3, Hinglish)",W19_F09,False
+2,ce93b7eb0f,W21,whisper-small (base),W21_F00,True
+2,ce93b7eb0f,W21,whisper-small (base),W21_F01,False
+2,ce93b7eb0f,W21,whisper-small (base),W21_F02,False
+2,ce93b7eb0f,W21,whisper-small (base),W21_F03,False
+2,ce93b7eb0f,W21,whisper-small (base),W21_F04,True
+2,ce93b7eb0f,W21,whisper-small (base),W21_F05,True
+2,ce93b7eb0f,W21,whisper-small (base),W21_F06,False
+2,ce93b7eb0f,W21,whisper-small (base),W21_F07,False
+2,ce93b7eb0f,W21,whisper-small (base),W21_F08,False
+2,ce93b7eb0f,W21,whisper-small (base),W21_F09,False
+2,ce93b7eb0f,W21,whisper-small (base),W21_F10,False
+2,959bd99e31,W00,whisper-small (ours),W00_F00,True
+2,959bd99e31,W00,whisper-small (ours),W00_F01,False
+2,959bd99e31,W00,whisper-small (ours),W00_F02,False
+2,959bd99e31,W00,whisper-small (ours),W00_F03,False
+2,959bd99e31,W00,whisper-small (ours),W00_F04,False
+2,959bd99e31,W00,whisper-small (ours),W00_F05,True
+2,959bd99e31,W00,whisper-small (ours),W00_F06,True
+2,959bd99e31,W00,whisper-small (ours),W00_F07,True
+2,959bd99e31,W00,whisper-small (ours),W00_F08,True
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F00,True
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F01,False
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F02,True
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F03,True
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F04,True
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F05,True
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F06,True
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F07,False
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F08,True
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F09,True
+2,dfe689ae66,W06,whisper-large-v3 (base),W06_F10,True
+2,12b6135324,W19,whisper-large-v3 (base),W19_F00,True
+2,12b6135324,W19,whisper-large-v3 (base),W19_F01,False
+2,12b6135324,W19,whisper-large-v3 (base),W19_F02,True
+2,12b6135324,W19,whisper-large-v3 (base),W19_F03,True
+2,12b6135324,W19,whisper-large-v3 (base),W19_F04,False
+2,12b6135324,W19,whisper-large-v3 (base),W19_F05,True
+2,12b6135324,W19,whisper-large-v3 (base),W19_F06,True
+2,12b6135324,W19,whisper-large-v3 (base),W19_F07,True
+2,12b6135324,W19,whisper-large-v3 (base),W19_F08,True
+2,12b6135324,W19,whisper-large-v3 (base),W19_F09,True
+2,356bd7d63d,W09,whisper-small (base),W09_F00,False
+2,356bd7d63d,W09,whisper-small (base),W09_F01,False
+2,356bd7d63d,W09,whisper-small (base),W09_F02,False
+2,356bd7d63d,W09,whisper-small (base),W09_F03,True
+2,356bd7d63d,W09,whisper-small (base),W09_F04,True
+2,356bd7d63d,W09,whisper-small (base),W09_F05,False
+2,356bd7d63d,W09,whisper-small (base),W09_F06,False
+2,356bd7d63d,W09,whisper-small (base),W09_F07,False
+2,356bd7d63d,W09,whisper-small (base),W09_F08,True
+2,356bd7d63d,W09,whisper-small (base),W09_F09,True
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F00,True
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F01,False
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F02,False
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F03,True
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F04,True
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F05,False
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F06,True
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F07,True
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F08,False
+2,9054440469,W13,"Trelis (large-v3, Hinglish)",W13_F09,False
+2,50c88d57c5,W24,whisper-small (ours),W24_F00,True
+2,50c88d57c5,W24,whisper-small (ours),W24_F01,False
+2,50c88d57c5,W24,whisper-small (ours),W24_F02,False
+2,50c88d57c5,W24,whisper-small (ours),W24_F03,True
+2,50c88d57c5,W24,whisper-small (ours),W24_F04,True
+2,50c88d57c5,W24,whisper-small (ours),W24_F05,True
+2,50c88d57c5,W24,whisper-small (ours),W24_F06,True
+2,50c88d57c5,W24,whisper-small (ours),W24_F07,True
+2,50c88d57c5,W24,whisper-small (ours),W24_F08,False
+2,50c88d57c5,W24,whisper-small (ours),W24_F09,True
+2,9ded161ad5,W19,whisper-small (base),W19_F00,False
+2,9ded161ad5,W19,whisper-small (base),W19_F01,False
+2,9ded161ad5,W19,whisper-small (base),W19_F02,False
+2,9ded161ad5,W19,whisper-small (base),W19_F03,False
+2,9ded161ad5,W19,whisper-small (base),W19_F04,False
+2,9ded161ad5,W19,whisper-small (base),W19_F05,False
+2,9ded161ad5,W19,whisper-small (base),W19_F06,False
+2,9ded161ad5,W19,whisper-small (base),W19_F07,False
+2,9ded161ad5,W19,whisper-small (base),W19_F08,False
+2,9ded161ad5,W19,whisper-small (base),W19_F09,False
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F00,False
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F01,True
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F02,True
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F03,True
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F04,True
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F05,True
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F06,True
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F07,True
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F08,True
+2,749dc9bc36,W16,whisper-large-v3 (base),W16_F09,False
+2,f27b40872e,W18,whisper-small (ours),W18_F00,True
+2,f27b40872e,W18,whisper-small (ours),W18_F01,False
+2,f27b40872e,W18,whisper-small (ours),W18_F02,True
+2,f27b40872e,W18,whisper-small (ours),W18_F03,False
+2,f27b40872e,W18,whisper-small (ours),W18_F04,True
+2,f27b40872e,W18,whisper-small (ours),W18_F05,False
+2,f27b40872e,W18,whisper-small (ours),W18_F06,True
+2,f27b40872e,W18,whisper-small (ours),W18_F07,False
+2,f27b40872e,W18,whisper-small (ours),W18_F08,True
+2,ada7836b81,W09,oracle (human transcript),W09_F00,True
+2,ada7836b81,W09,oracle (human transcript),W09_F01,False
+2,ada7836b81,W09,oracle (human transcript),W09_F02,False
+2,ada7836b81,W09,oracle (human transcript),W09_F03,False
+2,ada7836b81,W09,oracle (human transcript),W09_F04,True
+2,ada7836b81,W09,oracle (human transcript),W09_F05,False
+2,ada7836b81,W09,oracle (human transcript),W09_F06,False
+2,ada7836b81,W09,oracle (human transcript),W09_F07,True
+2,ada7836b81,W09,oracle (human transcript),W09_F08,False
+2,ada7836b81,W09,oracle (human transcript),W09_F09,True
+2,0b7962ab03,W19,whisper-small (ours),W19_F00,False
+2,0b7962ab03,W19,whisper-small (ours),W19_F01,False
+2,0b7962ab03,W19,whisper-small (ours),W19_F02,True
+2,0b7962ab03,W19,whisper-small (ours),W19_F03,False
+2,0b7962ab03,W19,whisper-small (ours),W19_F04,True
+2,0b7962ab03,W19,whisper-small (ours),W19_F05,True
+2,0b7962ab03,W19,whisper-small (ours),W19_F06,True
+2,0b7962ab03,W19,whisper-small (ours),W19_F07,False
+2,0b7962ab03,W19,whisper-small (ours),W19_F08,True
+2,0b7962ab03,W19,whisper-small (ours),W19_F09,True
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F00,False
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F01,False
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F02,False
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F03,True
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F04,False
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F05,False
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F06,True
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F07,False
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F08,False
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F09,False
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F10,True
+2,734e4d90b9,W04,"Trelis (large-v3, Hinglish)",W04_F11,True
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F00,True
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F01,True
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F02,False
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F03,True
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F04,False
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F05,True
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F06,False
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F07,True
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F08,False
+2,a937194eeb,W14,whisper-large-v3 (base),W14_F09,False
+2,dba7fecb37,W08,whisper-small (ours),W08_F00,True
+2,dba7fecb37,W08,whisper-small (ours),W08_F01,True
+2,dba7fecb37,W08,whisper-small (ours),W08_F02,False
+2,dba7fecb37,W08,whisper-small (ours),W08_F03,False
+2,dba7fecb37,W08,whisper-small (ours),W08_F04,False
+2,dba7fecb37,W08,whisper-small (ours),W08_F05,False
+2,dba7fecb37,W08,whisper-small (ours),W08_F06,False
+2,dba7fecb37,W08,whisper-small (ours),W08_F07,True
+2,dba7fecb37,W08,whisper-small (ours),W08_F08,True
+2,dba7fecb37,W08,whisper-small (ours),W08_F09,True
+2,dba7fecb37,W08,whisper-small (ours),W08_F10,False
+2,acfb16611f,W13,whisper-small (base),W13_F00,False
+2,acfb16611f,W13,whisper-small (base),W13_F01,False
+2,acfb16611f,W13,whisper-small (base),W13_F02,False
+2,acfb16611f,W13,whisper-small (base),W13_F03,True
+2,acfb16611f,W13,whisper-small (base),W13_F04,True
+2,acfb16611f,W13,whisper-small (base),W13_F05,False
+2,acfb16611f,W13,whisper-small (base),W13_F06,False
+2,acfb16611f,W13,whisper-small (base),W13_F07,False
+2,acfb16611f,W13,whisper-small (base),W13_F08,False
+2,acfb16611f,W13,whisper-small (base),W13_F09,False
+2,fae1aaac86,W01,whisper-small (ours),W01_F00,False
+2,fae1aaac86,W01,whisper-small (ours),W01_F01,True
+2,fae1aaac86,W01,whisper-small (ours),W01_F02,False
+2,fae1aaac86,W01,whisper-small (ours),W01_F03,False
+2,fae1aaac86,W01,whisper-small (ours),W01_F04,True
+2,fae1aaac86,W01,whisper-small (ours),W01_F05,True
+2,fae1aaac86,W01,whisper-small (ours),W01_F06,False
+2,fae1aaac86,W01,whisper-small (ours),W01_F07,False
+2,fae1aaac86,W01,whisper-small (ours),W01_F08,True
+2,fae1aaac86,W01,whisper-small (ours),W01_F09,False
+2,fae1aaac86,W01,whisper-small (ours),W01_F10,False
+2,fae1aaac86,W01,whisper-small (ours),W01_F11,True
+2,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F00,True
+2,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F01,False
+2,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F02,False
+2,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F03,False
+2,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F04,False
+2,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F05,True
+2,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F06,True
+2,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F07,True
+2,b624e2bbba,W00,"Trelis (large-v3, Hinglish)",W00_F08,False
+2,32d3306517,W23,whisper-large-v3 (base),W23_F00,False
+2,32d3306517,W23,whisper-large-v3 (base),W23_F01,False
+2,32d3306517,W23,whisper-large-v3 (base),W23_F02,False
+2,32d3306517,W23,whisper-large-v3 (base),W23_F03,False
+2,32d3306517,W23,whisper-large-v3 (base),W23_F04,True
+2,32d3306517,W23,whisper-large-v3 (base),W23_F05,True
+2,32d3306517,W23,whisper-large-v3 (base),W23_F06,True
+2,32d3306517,W23,whisper-large-v3 (base),W23_F07,False
+2,32d3306517,W23,whisper-large-v3 (base),W23_F08,False
+2,d6added1a4,W22,whisper-small (ours),W22_F00,False
+2,d6added1a4,W22,whisper-small (ours),W22_F01,True
+2,d6added1a4,W22,whisper-small (ours),W22_F02,False
+2,d6added1a4,W22,whisper-small (ours),W22_F03,True
+2,d6added1a4,W22,whisper-small (ours),W22_F04,False
+2,d6added1a4,W22,whisper-small (ours),W22_F05,False
+2,d6added1a4,W22,whisper-small (ours),W22_F06,False
+2,d6added1a4,W22,whisper-small (ours),W22_F07,False
+2,d6added1a4,W22,whisper-small (ours),W22_F08,False
+2,d6added1a4,W22,whisper-small (ours),W22_F09,False
+2,d6added1a4,W22,whisper-small (ours),W22_F10,True
+2,d6added1a4,W22,whisper-small (ours),W22_F11,True
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F00,True
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F01,True
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F02,True
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F03,False
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F04,False
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F05,True
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F06,True
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F07,True
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F08,False
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F09,False
+2,6071d6d471,W12,whisper-large-v3 (base),W12_F10,False
+2,61f64ea762,W04,whisper-small (ours),W04_F00,False
+2,61f64ea762,W04,whisper-small (ours),W04_F01,True
+2,61f64ea762,W04,whisper-small (ours),W04_F02,True
+2,61f64ea762,W04,whisper-small (ours),W04_F03,False
+2,61f64ea762,W04,whisper-small (ours),W04_F04,False
+2,61f64ea762,W04,whisper-small (ours),W04_F05,False
+2,61f64ea762,W04,whisper-small (ours),W04_F06,False
+2,61f64ea762,W04,whisper-small (ours),W04_F07,False
+2,61f64ea762,W04,whisper-small (ours),W04_F08,False
+2,61f64ea762,W04,whisper-small (ours),W04_F09,True
+2,61f64ea762,W04,whisper-small (ours),W04_F10,False
+2,61f64ea762,W04,whisper-small (ours),W04_F11,False
+2,9db9a110a5,W08,oracle (human transcript),W08_F00,True
+2,9db9a110a5,W08,oracle (human transcript),W08_F01,True
+2,9db9a110a5,W08,oracle (human transcript),W08_F02,False
+2,9db9a110a5,W08,oracle (human transcript),W08_F03,False
+2,9db9a110a5,W08,oracle (human transcript),W08_F04,True
+2,9db9a110a5,W08,oracle (human transcript),W08_F05,True
+2,9db9a110a5,W08,oracle (human transcript),W08_F06,False
+2,9db9a110a5,W08,oracle (human transcript),W08_F07,True
+2,9db9a110a5,W08,oracle (human transcript),W08_F08,True
+2,9db9a110a5,W08,oracle (human transcript),W08_F09,True
+2,9db9a110a5,W08,oracle (human transcript),W08_F10,True
+2,8000fa83e3,W17,whisper-small (ours),W17_F00,True
+2,8000fa83e3,W17,whisper-small (ours),W17_F01,True
+2,8000fa83e3,W17,whisper-small (ours),W17_F02,False
+2,8000fa83e3,W17,whisper-small (ours),W17_F03,True
+2,8000fa83e3,W17,whisper-small (ours),W17_F04,False
+2,8000fa83e3,W17,whisper-small (ours),W17_F05,False
+2,8000fa83e3,W17,whisper-small (ours),W17_F06,True
+2,8000fa83e3,W17,whisper-small (ours),W17_F07,False
+2,8000fa83e3,W17,whisper-small (ours),W17_F08,False
+2,dcb84eb280,W08,whisper-small (base),W08_F00,False
+2,dcb84eb280,W08,whisper-small (base),W08_F01,True
+2,dcb84eb280,W08,whisper-small (base),W08_F02,False
+2,dcb84eb280,W08,whisper-small (base),W08_F03,False
+2,dcb84eb280,W08,whisper-small (base),W08_F04,True
+2,dcb84eb280,W08,whisper-small (base),W08_F05,False
+2,dcb84eb280,W08,whisper-small (base),W08_F06,False
+2,dcb84eb280,W08,whisper-small (base),W08_F07,False
+2,dcb84eb280,W08,whisper-small (base),W08_F08,False
+2,dcb84eb280,W08,whisper-small (base),W08_F09,False
+2,dcb84eb280,W08,whisper-small (base),W08_F10,False
+2,6b8c226b33,W14,oracle (human transcript),W14_F00,False
+2,6b8c226b33,W14,oracle (human transcript),W14_F01,False
+2,6b8c226b33,W14,oracle (human transcript),W14_F02,False
+2,6b8c226b33,W14,oracle (human transcript),W14_F03,False
+2,6b8c226b33,W14,oracle (human transcript),W14_F04,False
+2,6b8c226b33,W14,oracle (human transcript),W14_F05,False
+2,6b8c226b33,W14,oracle (human transcript),W14_F06,False
+2,6b8c226b33,W14,oracle (human transcript),W14_F07,True
+2,6b8c226b33,W14,oracle (human transcript),W14_F08,False
+2,6b8c226b33,W14,oracle (human transcript),W14_F09,True
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F00,True
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F01,True
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F02,True
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F03,True
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F04,False
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F05,False
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F06,False
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F07,False
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F08,True
+2,7dd1c7f9bc,W10,whisper-large-v3 (base),W10_F09,False
+2,cb300af7ae,W13,oracle (human transcript),W13_F00,True
+2,cb300af7ae,W13,oracle (human transcript),W13_F01,False
+2,cb300af7ae,W13,oracle (human transcript),W13_F02,True
+2,cb300af7ae,W13,oracle (human transcript),W13_F03,True
+2,cb300af7ae,W13,oracle (human transcript),W13_F04,False
+2,cb300af7ae,W13,oracle (human transcript),W13_F05,False
+2,cb300af7ae,W13,oracle (human transcript),W13_F06,False
+2,cb300af7ae,W13,oracle (human transcript),W13_F07,True
+2,cb300af7ae,W13,oracle (human transcript),W13_F08,False
+2,cb300af7ae,W13,oracle (human transcript),W13_F09,True
+2,490482aa65,W10,oracle (human transcript),W10_F00,False
+2,490482aa65,W10,oracle (human transcript),W10_F01,True
+2,490482aa65,W10,oracle (human transcript),W10_F02,False
+2,490482aa65,W10,oracle (human transcript),W10_F03,True
+2,490482aa65,W10,oracle (human transcript),W10_F04,False
+2,490482aa65,W10,oracle (human transcript),W10_F05,False
+2,490482aa65,W10,oracle (human transcript),W10_F06,False
+2,490482aa65,W10,oracle (human transcript),W10_F07,False
+2,490482aa65,W10,oracle (human transcript),W10_F08,True
+2,490482aa65,W10,oracle (human transcript),W10_F09,False
+2,3650684781,W23,oracle (human transcript),W23_F00,True
+2,3650684781,W23,oracle (human transcript),W23_F01,True
+2,3650684781,W23,oracle (human transcript),W23_F02,True
+2,3650684781,W23,oracle (human transcript),W23_F03,False
+2,3650684781,W23,oracle (human transcript),W23_F04,True
+2,3650684781,W23,oracle (human transcript),W23_F05,True
+2,3650684781,W23,oracle (human transcript),W23_F06,True
+2,3650684781,W23,oracle (human transcript),W23_F07,False
+2,3650684781,W23,oracle (human transcript),W23_F08,False
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F00,True
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F01,False
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F02,True
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F03,True
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F04,True
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F05,True
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F06,True
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F07,False
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F08,True
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F09,True
+2,af69b54a9b,W06,"Trelis (large-v3, Hinglish)",W06_F10,True
+2,19824909f2,W05,whisper-small (base),W05_F00,True
+2,19824909f2,W05,whisper-small (base),W05_F01,True
+2,19824909f2,W05,whisper-small (base),W05_F02,False
+2,19824909f2,W05,whisper-small (base),W05_F03,False
+2,19824909f2,W05,whisper-small (base),W05_F04,False
+2,19824909f2,W05,whisper-small (base),W05_F05,True
+2,19824909f2,W05,whisper-small (base),W05_F06,False
+2,19824909f2,W05,whisper-small (base),W05_F07,False
+2,19824909f2,W05,whisper-small (base),W05_F08,False
+2,19824909f2,W05,whisper-small (base),W05_F09,True
+2,19824909f2,W05,whisper-small (base),W05_F10,False
+2,19824909f2,W05,whisper-small (base),W05_F11,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F00,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F01,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F02,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F03,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F04,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F05,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F06,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F07,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F08,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F09,False
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F10,True
+2,597fae3498,W22,"Trelis (large-v3, Hinglish)",W22_F11,False
+2,e260c5cf22,W00,whisper-small (base),W00_F00,False
+2,e260c5cf22,W00,whisper-small (base),W00_F01,False
+2,e260c5cf22,W00,whisper-small (base),W00_F02,False
+2,e260c5cf22,W00,whisper-small (base),W00_F03,False
+2,e260c5cf22,W00,whisper-small (base),W00_F04,False
+2,e260c5cf22,W00,whisper-small (base),W00_F05,False
+2,e260c5cf22,W00,whisper-small (base),W00_F06,True
+2,e260c5cf22,W00,whisper-small (base),W00_F07,False
+2,e260c5cf22,W00,whisper-small (base),W00_F08,False
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F00,True
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F01,False
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F02,False
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F03,False
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F04,False
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F05,True
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F06,False
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F07,False
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F08,False
+2,2d4ef40276,W09,"Trelis (large-v3, Hinglish)",W09_F09,True
+2,b585689330,W22,oracle (human transcript),W22_F00,False
+2,b585689330,W22,oracle (human transcript),W22_F01,False
+2,b585689330,W22,oracle (human transcript),W22_F02,False
+2,b585689330,W22,oracle (human transcript),W22_F03,True
+2,b585689330,W22,oracle (human transcript),W22_F04,False
+2,b585689330,W22,oracle (human transcript),W22_F05,False
+2,b585689330,W22,oracle (human transcript),W22_F06,True
+2,b585689330,W22,oracle (human transcript),W22_F07,False
+2,b585689330,W22,oracle (human transcript),W22_F08,False
+2,b585689330,W22,oracle (human transcript),W22_F09,False
+2,b585689330,W22,oracle (human transcript),W22_F10,True
+2,b585689330,W22,oracle (human transcript),W22_F11,False
+2,75e032c147,W11,whisper-small (base),W11_F00,False
+2,75e032c147,W11,whisper-small (base),W11_F01,False
+2,75e032c147,W11,whisper-small (base),W11_F02,False
+2,75e032c147,W11,whisper-small (base),W11_F03,False
+2,75e032c147,W11,whisper-small (base),W11_F04,False
+2,75e032c147,W11,whisper-small (base),W11_F05,False
+2,75e032c147,W11,whisper-small (base),W11_F06,False
+2,75e032c147,W11,whisper-small (base),W11_F07,False
+2,75e032c147,W11,whisper-small (base),W11_F08,True
+2,75e032c147,W11,whisper-small (base),W11_F09,False
+2,75e032c147,W11,whisper-small (base),W11_F10,False
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F00,False
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F01,False
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F02,False
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F03,False
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F04,True
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F05,False
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F06,True
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F07,False
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F08,True
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F09,False
+2,0736eecdf3,W20,"Trelis (large-v3, Hinglish)",W20_F10,True
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F00,False
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F01,True
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F02,True
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F03,True
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F04,False
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F05,False
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F06,False
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F07,True
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F08,True
+2,22ddd38363,W15,"Trelis (large-v3, Hinglish)",W15_F09,True
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F00,True
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F01,True
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F02,False
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F03,False
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F04,True
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F05,False
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F06,False
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F07,True
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F08,True
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F09,True
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F10,False
+2,5c8b8f8bc9,W05,"Trelis (large-v3, Hinglish)",W05_F11,True
+2,03799d502c,W12,oracle (human transcript),W12_F00,True
+2,03799d502c,W12,oracle (human transcript),W12_F01,True
+2,03799d502c,W12,oracle (human transcript),W12_F02,True
+2,03799d502c,W12,oracle (human transcript),W12_F03,True
+2,03799d502c,W12,oracle (human transcript),W12_F04,False
+2,03799d502c,W12,oracle (human transcript),W12_F05,True
+2,03799d502c,W12,oracle (human transcript),W12_F06,True
+2,03799d502c,W12,oracle (human transcript),W12_F07,True
+2,03799d502c,W12,oracle (human transcript),W12_F08,False
+2,03799d502c,W12,oracle (human transcript),W12_F09,False
+2,03799d502c,W12,oracle (human transcript),W12_F10,False
+2,a929c1641b,W15,whisper-small (ours),W15_F00,False
+2,a929c1641b,W15,whisper-small (ours),W15_F01,True
+2,a929c1641b,W15,whisper-small (ours),W15_F02,True
+2,a929c1641b,W15,whisper-small (ours),W15_F03,False
+2,a929c1641b,W15,whisper-small (ours),W15_F04,True
+2,a929c1641b,W15,whisper-small (ours),W15_F05,False
+2,a929c1641b,W15,whisper-small (ours),W15_F06,False
+2,a929c1641b,W15,whisper-small (ours),W15_F07,False
+2,a929c1641b,W15,whisper-small (ours),W15_F08,False
+2,a929c1641b,W15,whisper-small (ours),W15_F09,False
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F00,True
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F01,True
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F02,False
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F03,False
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F04,False
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F05,True
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F06,False
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F07,True
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F08,True
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F09,True
+2,34f1ee549e,W08,"Trelis (large-v3, Hinglish)",W08_F10,False
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F00,True
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F01,False
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F02,True
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F03,False
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F04,True
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F05,False
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F06,False
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F07,False
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F08,False
+2,d72b4af922,W03,"Trelis (large-v3, Hinglish)",W03_F09,False
+2,bb369a6375,W07,whisper-small (ours),W07_F00,False
+2,bb369a6375,W07,whisper-small (ours),W07_F01,False
+2,bb369a6375,W07,whisper-small (ours),W07_F02,False
+2,bb369a6375,W07,whisper-small (ours),W07_F03,True
+2,bb369a6375,W07,whisper-small (ours),W07_F04,False
+2,bb369a6375,W07,whisper-small (ours),W07_F05,False
+2,bb369a6375,W07,whisper-small (ours),W07_F06,False
+2,bb369a6375,W07,whisper-small (ours),W07_F07,False
+2,bb369a6375,W07,whisper-small (ours),W07_F08,True
+2,bb369a6375,W07,whisper-small (ours),W07_F09,False
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F00,True
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F01,False
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F02,True
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F03,True
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F04,True
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F05,False
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F06,False
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F07,False
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F08,False
+2,aba9e4d206,W13,whisper-large-v3 (base),W13_F09,True
+2,e46222c72e,W02,oracle (human transcript),W02_F00,True
+2,e46222c72e,W02,oracle (human transcript),W02_F01,True
+2,e46222c72e,W02,oracle (human transcript),W02_F02,False
+2,e46222c72e,W02,oracle (human transcript),W02_F03,False
+2,e46222c72e,W02,oracle (human transcript),W02_F04,False
+2,e46222c72e,W02,oracle (human transcript),W02_F05,False
+2,e46222c72e,W02,oracle (human transcript),W02_F06,False
+2,e46222c72e,W02,oracle (human transcript),W02_F07,False
+2,e46222c72e,W02,oracle (human transcript),W02_F08,False
+2,e46222c72e,W02,oracle (human transcript),W02_F09,False
+2,e46222c72e,W02,oracle (human transcript),W02_F10,False
+2,e46222c72e,W02,oracle (human transcript),W02_F11,True
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F00,False
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F01,True
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F02,False
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F03,True
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F04,True
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F05,False
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F06,False
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F07,False
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F08,True
+2,73d4d8b249,W07,"Trelis (large-v3, Hinglish)",W07_F09,False
+2,3a154c1b94,W03,oracle (human transcript),W03_F00,True
+2,3a154c1b94,W03,oracle (human transcript),W03_F01,False
+2,3a154c1b94,W03,oracle (human transcript),W03_F02,True
+2,3a154c1b94,W03,oracle (human transcript),W03_F03,True
+2,3a154c1b94,W03,oracle (human transcript),W03_F04,True
+2,3a154c1b94,W03,oracle (human transcript),W03_F05,True
+2,3a154c1b94,W03,oracle (human transcript),W03_F06,False
+2,3a154c1b94,W03,oracle (human transcript),W03_F07,False
+2,3a154c1b94,W03,oracle (human transcript),W03_F08,True
+2,3a154c1b94,W03,oracle (human transcript),W03_F09,False
+2,1f1f25a8df,W12,whisper-small (ours),W12_F00,True
+2,1f1f25a8df,W12,whisper-small (ours),W12_F01,False
+2,1f1f25a8df,W12,whisper-small (ours),W12_F02,True
+2,1f1f25a8df,W12,whisper-small (ours),W12_F03,True
+2,1f1f25a8df,W12,whisper-small (ours),W12_F04,False
+2,1f1f25a8df,W12,whisper-small (ours),W12_F05,False
+2,1f1f25a8df,W12,whisper-small (ours),W12_F06,False
+2,1f1f25a8df,W12,whisper-small (ours),W12_F07,True
+2,1f1f25a8df,W12,whisper-small (ours),W12_F08,False
+2,1f1f25a8df,W12,whisper-small (ours),W12_F09,True
+2,1f1f25a8df,W12,whisper-small (ours),W12_F10,False
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F00,True
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F01,False
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F02,True
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F03,True
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F04,True
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F05,True
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F06,True
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F07,True
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F08,False
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F09,True
+2,a4c3f50a3d,W06,whisper-small (ours),W06_F10,True
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F00,False
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F01,False
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F02,False
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F03,False
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F04,True
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F05,False
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F06,True
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F07,False
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F08,True
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F09,True
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F10,True
+2,3c76dd55ef,W04,whisper-large-v3 (base),W04_F11,True
+2,f9f7dd2c19,W06,whisper-small (base),W06_F00,True
+2,f9f7dd2c19,W06,whisper-small (base),W06_F01,True
+2,f9f7dd2c19,W06,whisper-small (base),W06_F02,True
+2,f9f7dd2c19,W06,whisper-small (base),W06_F03,True
+2,f9f7dd2c19,W06,whisper-small (base),W06_F04,True
+2,f9f7dd2c19,W06,whisper-small (base),W06_F05,True
+2,f9f7dd2c19,W06,whisper-small (base),W06_F06,True
+2,f9f7dd2c19,W06,whisper-small (base),W06_F07,False
+2,f9f7dd2c19,W06,whisper-small (base),W06_F08,False
+2,f9f7dd2c19,W06,whisper-small (base),W06_F09,False
+2,f9f7dd2c19,W06,whisper-small (base),W06_F10,True
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F00,True
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F01,False
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F02,False
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F03,True
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F04,False
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F05,False
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F06,False
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F07,True
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F08,False
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F09,False
+2,726e9311fa,W21,"Trelis (large-v3, Hinglish)",W21_F10,False
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F00,True
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F01,True
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F02,True
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F03,True
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F04,True
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F05,True
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F06,False
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F07,False
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F08,False
+2,cdf12d9b7b,W03,whisper-small (ours),W03_F09,False
+2,7c035be01e,W18,whisper-large-v3 (base),W18_F00,True
+2,7c035be01e,W18,whisper-large-v3 (base),W18_F01,False
+2,7c035be01e,W18,whisper-large-v3 (base),W18_F02,True
+2,7c035be01e,W18,whisper-large-v3 (base),W18_F03,False
+2,7c035be01e,W18,whisper-large-v3 (base),W18_F04,True
+2,7c035be01e,W18,whisper-large-v3 (base),W18_F05,False
+2,7c035be01e,W18,whisper-large-v3 (base),W18_F06,False
+2,7c035be01e,W18,whisper-large-v3 (base),W18_F07,False
+2,7c035be01e,W18,whisper-large-v3 (base),W18_F08,True
+2,253a44ce7f,W09,whisper-small (ours),W09_F00,True
+2,253a44ce7f,W09,whisper-small (ours),W09_F01,False
+2,253a44ce7f,W09,whisper-small (ours),W09_F02,False
+2,253a44ce7f,W09,whisper-small (ours),W09_F03,True
+2,253a44ce7f,W09,whisper-small (ours),W09_F04,False
+2,253a44ce7f,W09,whisper-small (ours),W09_F05,True
+2,253a44ce7f,W09,whisper-small (ours),W09_F06,True
+2,253a44ce7f,W09,whisper-small (ours),W09_F07,False
+2,253a44ce7f,W09,whisper-small (ours),W09_F08,True
+2,253a44ce7f,W09,whisper-small (ours),W09_F09,True
+2,60acaa056c,W17,oracle (human transcript),W17_F00,True
+2,60acaa056c,W17,oracle (human transcript),W17_F01,True
+2,60acaa056c,W17,oracle (human transcript),W17_F02,True
+2,60acaa056c,W17,oracle (human transcript),W17_F03,True
+2,60acaa056c,W17,oracle (human transcript),W17_F04,True
+2,60acaa056c,W17,oracle (human transcript),W17_F05,True
+2,60acaa056c,W17,oracle (human transcript),W17_F06,False
+2,60acaa056c,W17,oracle (human transcript),W17_F07,False
+2,60acaa056c,W17,oracle (human transcript),W17_F08,False
+2,771b7fec63,W15,oracle (human transcript),W15_F00,False
+2,771b7fec63,W15,oracle (human transcript),W15_F01,True
+2,771b7fec63,W15,oracle (human transcript),W15_F02,True
+2,771b7fec63,W15,oracle (human transcript),W15_F03,True
+2,771b7fec63,W15,oracle (human transcript),W15_F04,True
+2,771b7fec63,W15,oracle (human transcript),W15_F05,False
+2,771b7fec63,W15,oracle (human transcript),W15_F06,False
+2,771b7fec63,W15,oracle (human transcript),W15_F07,False
+2,771b7fec63,W15,oracle (human transcript),W15_F08,False
+2,771b7fec63,W15,oracle (human transcript),W15_F09,True
+2,c10b56978f,W14,whisper-small (base),W14_F00,False
+2,c10b56978f,W14,whisper-small (base),W14_F01,False
+2,c10b56978f,W14,whisper-small (base),W14_F02,False
+2,c10b56978f,W14,whisper-small (base),W14_F03,True
+2,c10b56978f,W14,whisper-small (base),W14_F04,False
+2,c10b56978f,W14,whisper-small (base),W14_F05,True
+2,c10b56978f,W14,whisper-small (base),W14_F06,False
+2,c10b56978f,W14,whisper-small (base),W14_F07,True
+2,c10b56978f,W14,whisper-small (base),W14_F08,False
+2,c10b56978f,W14,whisper-small (base),W14_F09,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F00,True
+2,2f1dfa6778,W05,whisper-small (ours),W05_F01,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F02,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F03,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F04,True
+2,2f1dfa6778,W05,whisper-small (ours),W05_F05,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F06,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F07,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F08,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F09,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F10,False
+2,2f1dfa6778,W05,whisper-small (ours),W05_F11,False
+2,0e83b1c20d,W00,oracle (human transcript),W00_F00,True
+2,0e83b1c20d,W00,oracle (human transcript),W00_F01,False
+2,0e83b1c20d,W00,oracle (human transcript),W00_F02,False
+2,0e83b1c20d,W00,oracle (human transcript),W00_F03,False
+2,0e83b1c20d,W00,oracle (human transcript),W00_F04,False
+2,0e83b1c20d,W00,oracle (human transcript),W00_F05,True
+2,0e83b1c20d,W00,oracle (human transcript),W00_F06,True
+2,0e83b1c20d,W00,oracle (human transcript),W00_F07,False
+2,0e83b1c20d,W00,oracle (human transcript),W00_F08,False
+2,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F00,True
+2,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F01,True
+2,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F02,False
+2,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F03,False
+2,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F04,True
+2,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F05,False
+2,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F06,True
+2,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F07,True
+2,faa7e31e48,W23,"Trelis (large-v3, Hinglish)",W23_F08,False
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F00,True
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F01,False
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F02,False
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F03,True
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F04,True
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F05,False
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F06,True
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F07,False
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F08,False
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F09,True
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F10,False
+2,2e1b777f67,W05,whisper-large-v3 (base),W05_F11,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F00,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F01,True
+2,2acbeeb32d,W01,oracle (human transcript),W01_F02,True
+2,2acbeeb32d,W01,oracle (human transcript),W01_F03,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F04,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F05,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F06,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F07,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F08,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F09,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F10,False
+2,2acbeeb32d,W01,oracle (human transcript),W01_F11,True
+2,d01f2630b9,W02,whisper-small (ours),W02_F00,True
+2,d01f2630b9,W02,whisper-small (ours),W02_F01,False
+2,d01f2630b9,W02,whisper-small (ours),W02_F02,False
+2,d01f2630b9,W02,whisper-small (ours),W02_F03,True
+2,d01f2630b9,W02,whisper-small (ours),W02_F04,False
+2,d01f2630b9,W02,whisper-small (ours),W02_F05,True
+2,d01f2630b9,W02,whisper-small (ours),W02_F06,False
+2,d01f2630b9,W02,whisper-small (ours),W02_F07,False
+2,d01f2630b9,W02,whisper-small (ours),W02_F08,True
+2,d01f2630b9,W02,whisper-small (ours),W02_F09,True
+2,d01f2630b9,W02,whisper-small (ours),W02_F10,True
+2,d01f2630b9,W02,whisper-small (ours),W02_F11,True
+2,a97ccfdcfb,W23,whisper-small (ours),W23_F00,True
+2,a97ccfdcfb,W23,whisper-small (ours),W23_F01,False
+2,a97ccfdcfb,W23,whisper-small (ours),W23_F02,False
+2,a97ccfdcfb,W23,whisper-small (ours),W23_F03,False
+2,a97ccfdcfb,W23,whisper-small (ours),W23_F04,True
+2,a97ccfdcfb,W23,whisper-small (ours),W23_F05,True
+2,a97ccfdcfb,W23,whisper-small (ours),W23_F06,True
+2,a97ccfdcfb,W23,whisper-small (ours),W23_F07,False
+2,a97ccfdcfb,W23,whisper-small (ours),W23_F08,False
+2,13e5ffde44,W14,whisper-small (ours),W14_F00,False
+2,13e5ffde44,W14,whisper-small (ours),W14_F01,False
+2,13e5ffde44,W14,whisper-small (ours),W14_F02,True
+2,13e5ffde44,W14,whisper-small (ours),W14_F03,True
+2,13e5ffde44,W14,whisper-small (ours),W14_F04,True
+2,13e5ffde44,W14,whisper-small (ours),W14_F05,True
+2,13e5ffde44,W14,whisper-small (ours),W14_F06,False
+2,13e5ffde44,W14,whisper-small (ours),W14_F07,True
+2,13e5ffde44,W14,whisper-small (ours),W14_F08,True
+2,13e5ffde44,W14,whisper-small (ours),W14_F09,False

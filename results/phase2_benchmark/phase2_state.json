@@ -1,0 +1,32 @@
+{
+  "A_windows": {
+    "done": true,
+    "finished": "2026-12-08 15:57",
+    "minutes": 130.6
+  },
+  "B_asr": {
+    "done": true,
+    "finished": "2026-12-08 18:05"
+  },
+  "C_facts": {
+    "done": true,
+    "finished": "2026-12-09 14:57",
+    "facts": 262
+  },
+  "D_summaries": {
+    "done": true,
+    "finished": "2026-12-09 16:00",
+    "summaries": 125
+  },
+  "judge_model": "groq: openai/gpt-oss-120b",
+  "E_judge": {
+    "done": true,
+    "finished": "2026-12-09 18:01",
+    "judge": "groq: openai/gpt-oss-120b",
+    "passes": 2
+  },
+  "F_report": {
+    "done": true,
+    "finished": "2026-12-10 04:59"
+  }
+}

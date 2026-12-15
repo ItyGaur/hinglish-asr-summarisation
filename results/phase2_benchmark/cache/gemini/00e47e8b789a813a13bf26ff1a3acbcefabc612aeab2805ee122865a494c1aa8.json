@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-09T16:26:02",
+  "kind": "judge",
+  "variant": 1,
+  "request": {
+    "model": "gemini-3.6-flash",
+    "temperature": null,
+    "system_instruction": "You are a strict, consistent evaluator of summary content. Output only JSON that matches the schema.",
+    "input": "Decide, for each numbered fact, whether the SUMMARY conveys it.\n\nA fact is supported if the summary states its core information or clearly implies it, even in different words, in another language (English, Hindi or Hinglish) or in another script. It is not supported if it is missing, only vaguely related, or contradicted. Judge each fact independently, using only the summary.\n\nAdditional rules: if the core of a fact is an exact element (a path, keyboard shortcut, command, value or name), the summary must contain that exact element. A garbled product name alone does not make an otherwise correct fact unsupported. Never give credit for content the summary invents.\n\nSUMMARY:\n<<<\nThis tutorial covers how to install and use the Gedit text editor on both Ubuntu Linux and Windows operating systems. It begins by welcoming viewers to the Spoken Tutorial project and explaining that basic knowledge of any operating system is required. The tutorial demonstrates installing Gedit on Ubuntu using the Ubuntu Software Center or terminal commands. Key features include creating new files, opening existing ones, saving, and closing them. It also explains the interface elements such as the menu bar, toolbar, and status bar. The tutorial shows how to create a new document, type text, save it with a filename, and close the file. It emphasizes the importance of regularly saving work to prevent data loss due to power cuts or system crashes.\n>>>\n\nFACTS:\nW02_F00: gedit can be installed on Ubuntu Linux using the Ubuntu Software Centre.\nW02_F01: gedit can be launched by searching for it in Dash Home and clicking its icon.\nW02_F02: Pressing Ctrl + Alt + T opens the terminal in Ubuntu Linux.\nW02_F03: Typing gedit in the terminal and pressing Enter launches a new gedit window.\nW02_F04: Untitled Document 1 is the default name assigned to a new document in gedit.\nW02_F05: An asterisk next to the file name on the tab indicates that the file is unsaved.\nW02_F06: The status bar displays the cursor position by line and column number.\nW02_F07: The default mode of the text editor is insert mode.\nW02_F08: The asterisk in the tab disappears after the file is saved.\nW02_F09: An open file can be closed by selecting Close from the File menu.\nW02_F10: A new file can be opened by clicking the plus sign icon on the toolbar.\nW02_F11: An existing document can be opened by selecting Open from the File menu.\n\nReturn exactly one judgement per fact id."
+  },
+  "output_text": "{\n  \"judgements\": [\n    {\n      \"fact_id\": \"W02_F00\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W02_F01\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F02\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F03\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F04\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F05\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F06\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F07\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F08\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F09\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F10\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W02_F11\",\n      \"supported\": false\n    }\n  ]\n}",
+  "response_model": "gemini-3.6-flash",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 350,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 605,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 605
+      }
+    ],
+    "thoughts_token_count": 891,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1846,
+    "traffic_type": null
+  },
+  "meta": {
+    "summary_id": "c068f41bdc",
+    "pass": 1
+  }
+}

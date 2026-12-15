@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-09T16:22:26",
+  "kind": "judge",
+  "variant": 1,
+  "request": {
+    "model": "gemini-3.6-flash",
+    "temperature": null,
+    "system_instruction": "You are a strict, consistent evaluator of summary content. Output only JSON that matches the schema.",
+    "input": "Decide, for each numbered fact, whether the SUMMARY conveys it.\n\nA fact is supported if the summary states its core information or clearly implies it, even in different words, in another language (English, Hindi or Hinglish) or in another script. It is not supported if it is missing, only vaguely related, or contradicted. Judge each fact independently, using only the summary.\n\nAdditional rules: if the core of a fact is an exact element (a path, keyboard shortcut, command, value or name), the summary must contain that exact element. A garbled product name alone does not make an otherwise correct fact unsupported. Never give credit for content the summary invents.\n\nSUMMARY:\n<<<\nThis tutorial covers how to use the JChemPaint software for creating chemical structures and understanding periodic table trends. It starts by opening the JChemPaint window on Ubuntu Linux OS version 12.04 with Java version 7. To open JChemPaint, you navigate to the desktop using the terminal commands `cd desktop` followed by `java -jar /path/to/jchempaint.jar`.\n\nThe tutorial then explains how to add elements to the periodic table using the keyboard or the \"select new drawing symbol from periodic table\" button. For example, clicking on the oxygen button shows information about oxygen in a tooltip. You can also type an element symbol directly into the text box and confirm it with the \"OK\" button.\n\nTo create a molecule like xenon difluoride (XeF2), you go to the Edit menu, Preferences, and uncheck the \"Show implicit hydrogens\" option. Click on fluorine and then the single bond button. Drag the cursor to the xenon atom and draw the bonds. Right-clicking on the xenon atom opens the Atom Popup Menu where you can change isotopes and properties. For instance, changing the element from xenon to calcium demonstrates the periodic table trends within different groups.\n>>>\n\nFACTS:\nW11_F00: The terminal in Ubuntu can be opened by pressing the Ctrl, Alt, and T keys simultaneously.\nW11_F01: JChemPaint is launched from the desktop directory using the command to run its jar file.\nW11_F02: The bottom toolbar contains buttons on the right side for entering an element symbol via keyboard and selecting a drawing symbol from the periodic table.\nW11_F03: Clicking the button to select a new drawing symbol from the periodic table opens the Choose an Element window.\nW11_F04: The information box displays details for the element over which the cursor is positioned.\nW11_F05: Clicking the keyboard element symbol button and then the panel opens a text box where an element symbol can be typed.\nW11_F06: The implicit hydrogens checkbox can be deselected in the Preferences window opened from the Edit menu.\nW11_F07: A small blue circle appears when bringing the cursor over an atom such as xenon before drawing bonds.\nW11_F08: Right-clicking on an atom opens its atom popup menu.\nW11_F09: Selecting the isotopes option opens a menu listing the isotopes of the selected element.\nW11_F10: An atom can be replaced with calcium by selecting calcium from the alkali earth metals category under the change element menu.\n\nReturn exactly one judgement per fact id."
+  },
+  "output_text": "{\n  \"judgements\": [\n    {\n      \"fact_id\": \"W11_F00\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F01\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W11_F02\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F03\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F04\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F05\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F06\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W11_F07\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F08\",\n      \"supported\": true\n    },\n    {\n      \"fact_id\": \"W11_F09\",\n      \"supported\": false\n    },\n    {\n      \"fact_id\": \"W11_F10\",\n      \"supported\": false\n    }\n  ]\n}",
+  "response_model": "gemini-3.6-flash",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 322,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 732,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 732
+      }
+    ],
+    "thoughts_token_count": 983,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2037,
+    "traffic_type": null
+  },
+  "meta": {
+    "summary_id": "65874cd7df",
+    "pass": 1
+  }
+}
