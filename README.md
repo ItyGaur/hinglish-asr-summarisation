@@ -1,109 +1,105 @@
-# Speech Errors and Screen Text in LLM Summaries of Hinglish Tutorial Videos
+# ASR Error Propagation and On-Screen Text Trade-Offs in LLM Summarization of Hinglish Tutorial Videos
 
-Code, data and results for a short NLP study (preliminary evidence, small N, silver references).
-Paper draft (IEEE conference format): `paper/main.tex`. Submission link: TODO.
+Code, data, results and app for our IEEE conference paper (`paper/paper.pdf`, LaTeX source `paper/main.tex`).
 
-**Question.** When Hindi-English (Hinglish) spoken-tutorial audio is transcribed by ASR and then
-summarised by an LLM, how much summary content is lost, and is the loss concentrated on
-Hindi-spoken or English-spoken content (code-switching loss, CSL)? And can text shown on screen
-in the tutorial video (read by OCR) make up for recognition errors?
+**Authors:** Gauri Dhingra, Ity Gaur, Nischhal Garg, Mahima Bhat, Preeti Singh, Dr. Sapna Juneja
+Dept. of CSE (AI&ML), Krishna Institute of Engineering & Technology (KIET), Ghaziabad, India
 
-**Setup.** 25 windows (5-10 min) from the MUCS 2021 Hi-En test set · ASR: whisper-small and
-Trelis whisper-hinglish-preview · summariser: Qwen2.5-7B-Instruct (4-bit, greedy) · controlled
-noise on Hindi-only / English-only tokens (10-50%) · script-shift and back-transliteration
-conditions · screen text from the matching Spoken Tutorial videos (audio-aligned, Tesseract OCR,
-raw and rule-cleaned) added to each transcript · metrics: judge-based fact recall (overall, by fact
-language, and for on-screen vs speech-only facts), ROUGE-1/2/L, BERTScore.
+## Question
 
-**Main findings.** whisper-small (WER 0.70) cuts fact recall from 0.47 to 0.21; the Hinglish-tuned
-Trelis model (WER 0.28) causes no significant loss, and much of its English-word error is English
-written in Devanagari, which the summariser handles without loss. Raw screen text lowers recall from a
-good transcript (0.51 → 0.39) but restores facts visible on screen when ASR is weak (0.18 → 0.30);
-cleaning the OCR text roughly halves the loss (not significant).
+When Hindi-English (Hinglish) tutorial speech is transcribed by ASR and then summarised by an LLM,
+how much of the lesson is lost, does word error rate (WER) predict that loss, does fine-tuning a small
+recogniser on Hinglish fix it, and can text shown on screen (read by OCR) make up for recognition errors?
 
-**Who did what (disclosure).** Silver reference summaries, atomic facts and the first
-English→Devanagari lexicon: **Gemini**. Summaries: **Qwen2.5-7B-Instruct**. Fact judgements:
-**Claude Sonnet 5.5** (chat interface, blind to condition, four passes for the English oracle).
-OCR: **Tesseract**. A human annotator checked 30 judge decisions and 105 reference facts.
+## Setup
+
+- **Data:** MUCS 2021 Hindi-English (Spoken Tutorial lectures). 25 windows of 5-10 min (126.3 min) from the
+  test set; 3,136 test segments (5.18 h) for segment-level scoring.
+- **Recognisers (2x2 design of size and Hinglish fine-tuning):** whisper-small, **whisper-small fine-tuned by us**
+  (81.99 h of MUCS training speech after removing every utterance that overlaps a test sentence),
+  whisper-large-v3, Trelis whisper-hinglish-preview. Decoding: faster-whisper, beam 5, temperature 0, language `hi`,
+  Silero VAD clips of at most 15 s.
+- **Fine-tuning:** 4,000 steps, batch 16, learning rate 1e-5, 500 warm-up steps, linear decay, SpecAugment time masking 0.05,
+  fp16 on one T4 GPU, no timestamp tokens.
+- **Summariser:** Qwen2.5-7B-Instruct, 4-bit NF4, greedy, one fixed prompt, 120-180-word English summaries.
+- **Evaluation:** language-tagged atomic facts (Gemini, human-checked), blind LLM judge (Claude Sonnet 5.5 for the main study;
+  gpt-oss-120b via the Groq API for the four-recogniser benchmark and Phase 3), validated against a native Hindi speaker.
+  Fact recall overall, per language and for on-screen vs speech-only facts; WER, CER, script-normalised WER (snWER), ROUGE, BERTScore;
+  paired Wilcoxon tests with Holm correction and 2,000-resample bootstrap CIs.
+- **Screen text:** frames every 2 s, Tesseract OCR, raw and rule-cleaned text; Phase 3 adds a novelty filter (keep only lines the
+  speaker did not say) and a confidence gate (add screen text only when Whisper loops or is unsure).
+
+## Main findings
+
+- A generic small recogniser (whisper-small, WER 0.70) cuts fact recall from **0.47 to 0.21**; the Hinglish-tuned Trelis model
+  (WER 0.28) causes no significant loss.
+- **WER overstates the damage:** much of the English "error" is English written in Devanagari, which the summariser handles
+  without loss (script-shift 0.47 -> 0.48, p = 0.88). Across window-recogniser pairs, recall loss correlates only weakly with WER (rho = 0.28).
+- **Fine-tuning whisper-small raises recall from 0.24 to 0.48**, the oracle level, at a sixth of the size of whisper-large-v3;
+  the recogniser with the lowest WER (Trelis) does not give the best summaries.
+- **Screen text is a fallback, not a free addition:** it restores on-screen facts when recognition is weak (0.18 -> 0.30) but
+  displaces spoken content when the transcript is good (oracle 0.51 -> 0.39). Cleaning halves the loss; the novelty filter and
+  gate reduce it further (trends, not significant after Holm correction).
 
 ## Repository structure
 
 ```
-notebooks/          pipeline, in order (01 ASR → 02 summaries/references → 03-05 follow-ups →
-                    06 video alignment + OCR + screen summaries → 07 cleaned screen text)
-scripts/            analysis scripts (each documents its inputs/outputs in its docstring)
-data/hinglish_asr_sum/
-  outputs/          ASR hypotheses + metrics, selected windows, silver references/facts,
-                    all input conditions, all summaries, ROUGE and BERTScore for every summary
-  logs/             every prompt template and run configuration (model revisions, settings)
-  cache/            raw model responses (Gemini, Qwen)
-judging/
-  protocol/         judge rules + Claude-vs-Gemini judge comparison
-  pass1_original/   main judging pass (W00-W24): packets, raw replies, blind mappings, decisions
-  pass2_script_shift/   script-shift session (+ oracle/Trelis re-judged = test-retest)
-  pass3_hinglish_noise/ first Hinglish outputs (cut off at 320 tokens) + noise 10/30% (+ oracle, 3rd pass)
-  pass4_hinglish_v2/    re-generated Hinglish outputs, limit 1024 tokens (+ oracle, 4th pass)
-  pass5_video/          session A: raw screen text (+ no-screen summaries re-judged)
-  pass6_video_clean/    session B: cleaned screen text (+ no-screen and raw-screen anchors)
-data/video/         alignment, raw screen text, screen summaries (alignment_v1_before_fix.csv = before
-                    the 4-window alignment fix)
-data/video_clean/   cleaned screen text, per-line keep/drop log, cleaned-screen summaries
-human_spotcheck/    human labels vs judge, reference-fact and tag accuracy
+paper/                      final 6-page IEEE paper: paper.pdf, main.tex, figures/
+notebooks/                  pipeline, in order
+  01-07                     main study: ASR -> summaries/references -> follow-ups -> video OCR -> cleaned screen text
+  08_phase1_finetune_whisper_small.ipynb      fine-tuning + segment-level scores of the four recognisers (Table V)
+  09_phase2_four_recogniser_benchmark.ipynb   25-window benchmark with the API judge (Table VI, Fig. 6)
+  10_phase3_screen_gating.ipynb               novelty filter + confidence gate (Table VII)
+scripts/                    analysis scripts for the main study
+data/hinglish_asr_sum/      main study: ASR outputs, windows, silver references/facts, all conditions and summaries,
+                            prompts and run configs, raw model responses (cache/)
+data/video/, data/video_clean/   alignment, raw and cleaned screen text, screen summaries
+data/phase1_manifests/      training/dev/test lists after test-overlap removal (stats.json has the counts)
+judging/                    main-study judging passes 1-6 (packets, raw replies, blind mappings) + judge protocol
+human_spotcheck/            human labels vs judge, reference-fact and tag accuracy
 results/
-  final/            ← main results: every condition × every metric, paired tests, noise slopes,
-                      metric validity, judge reliability
-  step2_16windows/  first analysis on 16 windows (kept for transparency)
-  step2_25windows/  single-pass analysis on 25 windows
-  two_pass_average/ oracle/Trelis averaged over two judging passes
-  asr_analysis/     what happens to English words in ASR output (re-scripting vs mishearing)
-  script_shift/     script-shift and back-transliteration results, judge test-retest
-  video/            screen-text results: paired tests, recall tables, gained/lost facts,
-                    on-screen fact split (fact_screen_overlap.csv)
-paper/              IEEE LaTeX source (main.tex), figures, bibliography
+  final/, video/, ...       main-study results (Tables II-IV, Figs. 2-5)
+  phase1_finetune/          training log, per-segment hypotheses of all four recognisers, metrics, snWER, 2x2 table,
+                            100-pair re-scripting audit, HTML reports
+  phase2_benchmark/         window transcripts, facts, references, summaries, API-judge decisions (+ raw answers),
+                            recall table, paired tests, WER-vs-recall points, human check
+  phase3_screen_gating/     screen inputs, gate decisions, 375 summaries, judge decisions (+ raw answers), results table
+app/                        the demo app (see below)
 ```
 
-## Reproduce the analysis
+## The app
 
-Python 3.10+, `pip install pandas numpy scipy rouge-score==0.1.2`.
+`app/` turns the pipeline into a tool: upload a tutorial video or audio file, run the four recognisers on the same
+speech clips, read the screen, write summaries, and compare everything side by side.
 
-```bash
-python scripts/final_analysis.py --root data/hinglish_asr_sum \
-  --pass1 judging/pass1_original/judgements_25w.csv \
-  --pass2 judging/pass2_script_shift/judgements_script_shift.csv \
-  --pass3 judging/pass3_hinglish_noise/judgements_pass3_hinglish_noise.csv \
-  --v2 data/hinglish_asr_sum/outputs/step2/summaries_v2.csv \
-  --bertscore data/hinglish_asr_sum/outputs/step2/bertscore_all.csv \
-  --pass4 judging/pass4_hinglish_v2/judgements_pass4_hinglish_v2.csv \
-  --hinglish-v2 data/hinglish_asr_sum/outputs/step2/summaries_hinglish_v2.csv \
-  --out results/final
-```
+- **FastAPI backend** (`api.py`, `core/`): job queue, one GPU job at a time; ASR, OCR, summaries, comparisons, downloads.
+- **Streamlit app** (`streamlit_app.py`): upload, transcripts with highlighted disagreements and warning badges, quality,
+  summaries, screen text, downloads.
+- **Dashboard** (`dashboard/`, served at `/dashboard/`): summary cards, term coverage, similarity heatmap, screen-text
+  differences, and the paper's benchmark results.
+- **Run on Colab (T4):** open `app/colab/Hinglish_App_Colab.ipynb`; it prints public links.
+  **Run locally:** `pip install -r app/requirements.txt` then `app/run_local.sh` (or `run_local.bat`).
+  `APP_FAKE=1` runs the whole interface with fake models in a minute.
 
-Screen-text results (after the judge replies are in `judging/pass5_video` and `pass6_video_clean`):
+See `app/README.md` for settings and details.
 
-```bash
-python scripts/judge_video.py score --root data/hinglish_asr_sum --res judging/pass5_video \
-  --screen data/video/screen_text.csv --passes results/final/judgements_all_passes.csv
-python scripts/judge_video.py score --set clean --root data/hinglish_asr_sum --res judging/pass6_video_clean \
-  --screen data/video/screen_text.csv
-```
+## Reproduce
 
-Re-running the models (ASR, Qwen, BERTScore) needs a GPU (free Colab/Kaggle T4); see the notebooks.
-The MUCS audio is downloaded by notebook 01 from OpenSLR and is not stored here; the tutorial videos
-are downloaded by notebook 06 from spoken-tutorial.org (URLs in the notebook) and are not stored here.
+- Main-study analysis: see `scripts/final_analysis.py` and the notebooks 01-07 (Python 3.10+, `pandas numpy scipy rouge-score==0.1.2`).
+- Fine-tuning, benchmark and Phase 3: run notebooks 08, 09 and 10 on a free Colab T4. Each notebook is staged and resumable
+  and saves everything to Google Drive. API keys (Gemini, Groq) are read from Colab secrets and are never stored in the notebooks.
+- The MUCS audio is downloaded by the notebooks from OpenSLR 104 and is not stored here. Model weights are not stored here.
 
 ## Known limitations
 
-Silver (LLM-written) references; 25 windows, one domain (spoken software tutorials); only 28
-English-tagged facts; one summariser; LLM judge with moderate test-retest agreement
-(pairwise κ 0.36-0.75 across four passes; human agreement κ 0.90 on 30 decisions); the English
-tag is a script-share threshold. Hinglish output: Qwen mostly wrote Devanagari Hindi rather than the
-requested Roman-script Hinglish; the first run was cut off by a 320-token limit (kept as
-`hinglish_320`) and was re-generated with a 1024-token limit (`hinglish`); 6/75 re-generated outputs
-fell into repetition loops (`results/final/hinglish_truncation.csv`). Video: 8 of 25 windows needed a
-weak or fallback alignment, OCR is English-only and noisy, and the on-screen fact split is a word-overlap
-heuristic.
+Silver (LLM-written) references; 25 windows from one domain (software tutorials); only 28 English-tagged facts; one summariser;
+the main-study judge was used through a chat interface (moderate test-retest agreement), the benchmark judge through an API;
+our fine-tuned model was trained on the same tutorial domain (test sentences removed, speaker overlap not checked);
+Trelis differs from our model in data and training as well as size; OCR is English-only and 8 of 25 video alignments were weak;
+Phase 3 was judged once and its effects are trends.
 
 ## Licence
 
-Code: MIT (`LICENSE`). Data and results: CC BY-SA 4.0, derived from MUCS 2021 / OpenSLR 104
-(`DATA_LICENSE.md`).
+Code: MIT (`LICENSE`). Data and results: CC BY-SA 4.0, derived from MUCS 2021 / OpenSLR 104 (`DATA_LICENSE.md`).
+Model-generated text was produced with Gemini (references, facts, lexicon), Qwen2.5-7B-Instruct (summaries),
+Claude Sonnet 5.5 and gpt-oss-120b (fact judgements).

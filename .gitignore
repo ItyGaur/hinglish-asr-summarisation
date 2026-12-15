@@ -18,3 +18,12 @@ Thumbs.db
 *.webm
 *.mp4
 frames/
+# model weights and training checkpoints (too large; not redistributed)
+checkpoints/
+*-ct2/
+*.bin
+*.safetensors
+*.pt
+# app run data
+app_jobs/
+jobs/
