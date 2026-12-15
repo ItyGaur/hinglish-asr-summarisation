@@ -1,0 +1,27 @@
+# Speech recognition (paper pipeline)
+faster-whisper==1.2.1
+av==16.0.1
+ctranslate2
+soundfile
+numpy
+# Summariser (paper setting needs a CUDA GPU; on a laptop use SUMMARISER=api)
+transformers>=4.57
+accelerate
+bitsandbytes ; platform_system == "Linux"
+torch
+openai
+# Screen text (needs the tesseract program too: apt install tesseract-ocr / brew install tesseract)
+pytesseract
+imagehash
+Pillow
+wordfreq
+# Metrics and app
+jiwer
+pandas
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+# Only for converting Trelis
+huggingface_hub

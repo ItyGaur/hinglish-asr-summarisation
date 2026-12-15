@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summary comparison · Hinglish tutorials</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="mark">HS</div>
+    <div>
+      <h1>Summary comparison</h1>
+      <p class="sub">Four recognisers, one summariser: what reaches the summary?</p>
+    </div>
+  </div>
+  <nav>
+    <button class="tab active" data-view="job">Your tutorials</button>
+    <button class="tab" data-view="bench">Research benchmark</button>
+  </nav>
+  <div id="conn" class="conn">connecting…</div>
+</header>
+
+<main>
+  <section id="view-job">
+    <div class="toolbar">
+      <label>Tutorial <select id="job-select"></select></label>
+      <div class="seg" id="variant">
+        <button data-v="none" class="on">Transcript only</button>
+        <button data-v="screen">With screen text</button>
+      </div>
+      <span id="job-meta" class="muted"></span>
+    </div>
+    <div id="empty" class="empty hidden">
+      <h2>No finished jobs yet</h2>
+      <p>Upload a tutorial in the Streamlit app. Finished jobs appear here automatically.</p>
+    </div>
+    <div id="job-body">
+      <div id="cards" class="cards"></div>
+      <div class="grid2">
+        <div class="panel">
+          <h3>Which content terms reach which summary</h3>
+          <p class="muted">Terms missing from some summaries come first. A term found in only one summary is highlighted in that card.</p>
+          <div id="terms" class="scroll"></div>
+        </div>
+        <div class="panel">
+          <h3>How similar the summaries are</h3>
+          <p class="muted">ROUGE-L F1 between transcript-only summaries (1 = identical wording).</p>
+          <div id="sim"></div>
+          <div id="refm"></div>
+        </div>
+      </div>
+      <div class="panel" id="screen-panel">
+        <h3>What screen text changed</h3>
+        <p class="muted">For each transcript: terms the summary gained and lost when screen text was added. With the Auto setting (default), screen text is added only when the recogniser loops or is unsure.</p>
+        <div id="screen-diff"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="view-bench" class="hidden">
+    <div class="panel">
+      <h3>Does a lower WER give a better summary?</h3>
+      <p class="muted">25 MUCS 2021 tutorial windows, Qwen2.5-7B summaries, facts judged by gpt-oss-120b (2 passes). Bars: 95% bootstrap intervals. Grey band: summaries of the human transcript.</p>
+      <div id="bench-scatter"></div>
+    </div>
+    <div class="grid2">
+      <div class="panel">
+        <h3>Fact recall by language of the fact</h3>
+        <div id="bench-tags"></div>
+      </div>
+      <div class="panel">
+        <h3>Numbers</h3>
+        <div id="bench-table"></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Adding screen text selectively (Phase 3)</h3>
+      <p class="muted">Change in fact recall when screen text is added, against the same transcript without it (25 windows, gpt-oss-120b judge, 268 facts, one pass). <b>Gated</b> = new screen lines added only in windows where the recogniser loops or is unsure; this is the app's Auto setting.</p>
+      <div id="bench-screen"></div>
+    </div>
+  </section>
+</main>
+<div id="tip" class="tip hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>
