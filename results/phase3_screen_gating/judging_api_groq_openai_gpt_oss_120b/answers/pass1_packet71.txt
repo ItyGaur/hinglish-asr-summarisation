@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "item": "35d12359a3",
+      "judgements": {
+        "W11_F00": false,
+        "W11_F01": true,
+        "W11_F02": true,
+        "W11_F03": true,
+        "W11_F04": true,
+        "W11_F05": false,
+        "W11_F06": false,
+        "W11_F07": false,
+        "W11_F08": false,
+        "W11_F09": false,
+        "W11_F10": true
+      }
+    },
+    {
+      "item": "c34dec83cb",
+      "judgements": {
+        "W15_F00": false,
+        "W15_F01": true,
+        "W15_F02": true,
+        "W15_F03": false,
+        "W15_F04": false,
+        "W15_F05": false,
+        "W15_F06": false,
+        "W15_F07": false,
+        "W15_F08": true,
+        "W15_F09": true
+      }
+    },
+    {
+      "item": "af69b54a9b",
+      "judgements": {
+        "W06_F00": false,
+        "W06_F01": true,
+        "W06_F02": true,
+        "W06_F03": true,
+        "W06_F04": true,
+        "W06_F05": true,
+        "W06_F06": false,
+        "W06_F07": false,
+        "W06_F08": true,
+        "W06_F09": true
+      }
+    },
+    {
+      "item": "3c04260cc3",
+      "judgements": {
+        "W04_F00": true,
+        "W04_F01": true,
+        "W04_F02": true,
+        "W04_F03": true,
+        "W04_F04": false,
+        "W04_F05": true,
+        "W04_F06": false,
+        "W04_F07": false,
+        "W04_F08": false,
+        "W04_F09": false
+      }
+    }
+  ]
+}
