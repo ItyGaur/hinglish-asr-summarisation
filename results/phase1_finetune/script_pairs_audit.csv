@@ -1,0 +1,101 @@
+﻿system,ref,hyp,same word? (y/n)
+"Trelis (large-v3, Hinglish)",एडिट,edit,y
+whisper-small (ours),accounts,एकाउंट्स,y
+"Trelis (large-v3, Hinglish)",सेव,save,y
+"Trelis (large-v3, Hinglish)",मैन्यूअल,manual,y
+"Trelis (large-v3, Hinglish)",प्लेसहोल्डर्स,placeholders,y
+whisper-small (ours),क्लिक,click,y
+whisper-large-v3 (base),mission,मिशन,y
+whisper-small (ours),syntax,सिंटेक्स,y
+whisper-large-v3 (base),फीचर्स,features,y
+whisper-small (ours),menu,मेन्यू,y
+"Trelis (large-v3, Hinglish)",क्लिक,click,y
+whisper-large-v3 (base),editor,एडिटर,y
+whisper-large-v3 (base),master,मास्टर,y
+"Trelis (large-v3, Hinglish)",एन्टर,enter,y
+whisper-small (ours),keywords,कीवर्ड्स,y
+whisper-small (ours),click,क्लिक,y
+"Trelis (large-v3, Hinglish)",क्लिक,click,y
+"Trelis (large-v3, Hinglish)",स्लाइड,slide,y
+whisper-small (base),cursor,कर्सर,y
+whisper-small (ours),version,वर्शन,y
+whisper-large-v3 (base),टैब,tab,y
+whisper-small (ours),terminal,टर्मिनल,y
+whisper-small (ours),type,टाइप,y
+"Trelis (large-v3, Hinglish)",लॉगिन,login,y
+whisper-large-v3 (base),connection,कनेक्शन,y
+"Trelis (large-v3, Hinglish)",डिलीट,delete,y
+whisper-small (ours),application,एप्लिकेशन,y
+whisper-small (base),enter,अंटर,n
+whisper-small (ours),रेड,red,y
+"Trelis (large-v3, Hinglish)",लिबर,labor,n
+whisper-small (ours),field,फील्ड,y
+whisper-large-v3 (base),format,फॉर्मेट,y
+whisper-small (ours),penicillin,पैनसीलीन,n
+whisper-large-v3 (base),click,क्लिक,y
+whisper-small (base),smiles,इस्माल्स,n
+whisper-small (ours),mission,मिशन,y
+whisper-small (ours),text,टेक्स्ट,y
+whisper-small (ours),date,डेट,y
+whisper-small (base),enter,अन्तर,n
+"Trelis (large-v3, Hinglish)",डॉक्युमेंट,document,y
+whisper-small (base),option,अप्षन,n
+whisper-small (ours),color,कलर,y
+whisper-small (ours),option,ऑप्शन,y
+whisper-small (ours),पिडीऍफ़,pdf,y
+whisper-small (ours),click,क्लिक,y
+whisper-small (ours),click,क्लिक,y
+whisper-small (base),click,क्लिक,y
+whisper-small (ours),periodic,पीरोडिक,n
+whisper-large-v3 (base),टेक्स्ट,text,y
+"Trelis (large-v3, Hinglish)",impress,इम्प्रेस,y
+whisper-large-v3 (base),हैन्डाउट,handout,y
+whisper-large-v3 (base),मेथ्स,maths,n
+whisper-large-v3 (base),content,कंटेंट,y
+whisper-large-v3 (base),templates,टेंपलेट्स,y
+whisper-small (ours),click,क्लिक,y
+whisper-large-v3 (base),क्लिक,click,y
+whisper-small (ours),document,डॉक्मेंट,n
+whisper-small (base),option,अप्षन,n
+"Trelis (large-v3, Hinglish)",ट्युटोरियल,tutorial,y
+whisper-small (base),print,प्रिंट,y
+"Trelis (large-v3, Hinglish)",यूज़र,user,y
+"Trelis (large-v3, Hinglish)",notes,नोट्स,y
+whisper-small (base),file,फाल,n
+"Trelis (large-v3, Hinglish)",ऑफिस,office,y
+whisper-large-v3 (base),name,नाम,n
+whisper-small (base),text,टेक्स्त,n
+whisper-small (ours),site,साइट,y
+whisper-small (ours),link,लिंक,y
+whisper-small (base),text,टेक्स्टेटी,n
+whisper-large-v3 (base),शॉर्टकट,shortcut,y
+whisper-small (ours),field,फील्ड,y
+whisper-small (base),click,क्लिक,y
+whisper-small (base),insert,इनसर्ट,y
+"Trelis (large-v3, Hinglish)",क्लास,class,y
+"Trelis (large-v3, Hinglish)",link,लिंक,y
+whisper-small (ours),enter,एंटर,y
+whisper-small (ours),edit,एडिट,y
+whisper-small (ours),dialog,डायलॉग,y
+whisper-large-v3 (base),option,ऑप्शन,y
+whisper-large-v3 (base),window,विंडो,y
+whisper-large-v3 (base),टाइटल,title,y
+whisper-large-v3 (base),print,प्रिंट,y
+whisper-small (ours),system,सिस्टम,y
+whisper-large-v3 (base),डॉक्युमेंट,document,y
+whisper-small (ours),pane,पैन,n
+whisper-large-v3 (base),project,प्रोजेक्ट,y
+whisper-small (ours),mission,मिशन,y
+whisper-large-v3 (base),click,क्लिक,y
+whisper-large-v3 (base),click,क्लिक,y
+whisper-small (ours),document,डॉक्यूमेंट,y
+"Trelis (large-v3, Hinglish)",टैब,tab,y
+whisper-small (ours),project,प्रोजेक्ट,y
+whisper-small (ours),export,एक्सपोर्ट,y
+whisper-small (base),edit,अदिट,n
+"Trelis (large-v3, Hinglish)",अनडू,undo,y
+"Trelis (large-v3, Hinglish)",लाइन,line,y
+whisper-small (base),type,ताएप,n
+whisper-small (base),three,त्री,n
+whisper-small (base),click,क्लिक,y
+whisper-large-v3 (base),बुक,book,y

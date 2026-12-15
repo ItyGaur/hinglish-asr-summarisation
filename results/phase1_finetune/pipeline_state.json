@@ -1,0 +1,40 @@
+{
+  "1_data": {
+    "done": true,
+    "finished": "2026-12-04 12:26",
+    "train_hours": 81.99,
+    "test_hours": 5.18,
+    "train_removed_overlap_with_test": 3438
+  },
+  "2_train": {
+    "done": true,
+    "finished": "2026-12-05 06:55",
+    "steps": 4000
+  },
+  "3_export": {
+    "done": true,
+    "finished": "2026-12-05 06:56",
+    "step": 4000
+  },
+  "4_eval": {
+    "done": true,
+    "finished": "2026-12-07 07:16",
+    "systems": [
+      "whisper-small (base)",
+      "whisper-small (ours)",
+      "whisper-large-v3 (base)",
+      "Trelis (large-v3, Hinglish)"
+    ]
+  },
+  "5_report": {
+    "done": true,
+    "finished": "2026-12-07 07:26",
+    "segments": 3136
+  },
+  "5b_script": {
+    "done": true,
+    "finished": "2026-12-07 07:27",
+    "best_plain": "whisper-small (ours)",
+    "best_script_normalised": "whisper-small (ours)"
+  }
+}
