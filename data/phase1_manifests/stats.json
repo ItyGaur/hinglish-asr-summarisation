@@ -1,0 +1,14 @@
+{
+  "train_raw": 52825,
+  "test_raw": 3136,
+  "train_after_length_filter": 52769,
+  "train_removed_overlap_with_test": 3438,
+  "train_segments": 48049,
+  "train_hours": 81.99,
+  "dev_segments": 1282,
+  "dev_hours": 2.27,
+  "test_segments": 3136,
+  "test_hours": 5.18,
+  "pct_latin": 0.8571250182105767,
+  "pct_deva": 0.9836833232741576
+}
