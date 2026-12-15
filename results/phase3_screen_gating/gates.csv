@@ -1,0 +1,101 @@
+input,window_id,mean_avg_logprob,max_compression_ratio,low_confidence,loop,gate_open
+whisper-small (base),W00,-0.3664244330932092,16.555555555555557,False,True,True
+whisper-small (base),W01,-0.3459945008219711,15.612903225806452,False,True,True
+whisper-small (base),W02,-0.3359417838803833,14.516129032258064,False,True,True
+whisper-small (base),W03,-0.3917019810228702,15.526315789473683,False,True,True
+whisper-small (base),W04,-0.3731309767380629,17.76,False,True,True
+whisper-small (base),W05,-0.399134186171685,8.277777777777779,False,True,True
+whisper-small (base),W06,-0.3980308113057806,6.139240506329114,False,True,True
+whisper-small (base),W07,-0.3548476629751167,15.928571428571429,False,True,True
+whisper-small (base),W08,-0.3847937852820246,10.418604651162791,False,True,True
+whisper-small (base),W09,-0.3736838573652178,16.291666666666668,False,True,True
+whisper-small (base),W10,-0.4029889666771182,17.352941176470587,False,True,True
+whisper-small (base),W11,-0.3678402935122002,4.717948717948718,False,True,True
+whisper-small (base),W12,-0.3826223319362384,15.526315789473683,False,True,True
+whisper-small (base),W13,-0.3901998554301559,20.181818181818183,False,True,True
+whisper-small (base),W14,-0.3674083213329692,15.526315789473683,False,True,True
+whisper-small (base),W15,-0.3563699456939058,14.833333333333334,False,True,True
+whisper-small (base),W16,-0.3678350046581005,17.225806451612904,False,True,True
+whisper-small (base),W17,-0.3540676857962768,16.291666666666668,False,True,True
+whisper-small (base),W18,-0.3912080746852335,15.612903225806452,False,True,True
+whisper-small (base),W19,-0.3377369989173618,13.516129032258064,False,True,True
+whisper-small (base),W20,-0.3720273838949298,12.771428571428572,False,True,True
+whisper-small (base),W21,-0.3578866970019073,15.612903225806452,False,True,True
+whisper-small (base),W22,-0.364069109152938,5.8,False,True,True
+whisper-small (base),W23,-0.3740200445523828,15.612903225806452,False,True,True
+whisper-small (base),W24,-0.3973426372026339,21.70833333333333,False,True,True
+whisper-small (ours),W00,-0.068762847032452,2.300546448087432,False,False,False
+whisper-small (ours),W01,-0.0643737148457676,2.0698924731182795,False,False,False
+whisper-small (ours),W02,-0.0558855411963946,2.3282828282828283,False,False,False
+whisper-small (ours),W03,-0.0812005958964948,2.068421052631579,False,False,False
+whisper-small (ours),W04,-0.0605146176934478,2.220720720720721,False,False,False
+whisper-small (ours),W05,-0.0789892331600879,2.266949152542373,False,False,False
+whisper-small (ours),W06,-0.0617881256166402,2.2598870056497176,False,False,False
+whisper-small (ours),W07,-0.090573667102246,2.293838862559242,False,False,False
+whisper-small (ours),W08,-0.0644165962656689,2.1565217391304348,False,False,False
+whisper-small (ours),W09,-0.0644507879881172,1.9891891891891893,False,False,False
+whisper-small (ours),W10,-0.0749991626943678,2.5121951219512195,False,True,True
+whisper-small (ours),W11,-0.0622623295938082,2.178343949044586,False,False,False
+whisper-small (ours),W12,-0.0734146308979435,2.4444444444444446,False,True,True
+whisper-small (ours),W13,-0.0662196490046651,1.947368421052632,False,False,False
+whisper-small (ours),W14,-0.0855995154379389,2.1116751269035534,False,False,False
+whisper-small (ours),W15,-0.0707178297146625,2.44,False,True,True
+whisper-small (ours),W16,-0.0634435927194098,2.067357512953368,False,False,False
+whisper-small (ours),W17,-0.0745331517355223,2.317204301075269,False,False,False
+whisper-small (ours),W18,-0.0727074761523116,2.3085714285714287,False,False,False
+whisper-small (ours),W19,-0.0568639683439283,2.1576576576576576,False,False,False
+whisper-small (ours),W20,-0.0586446985940899,2.3131868131868134,False,False,False
+whisper-small (ours),W21,-0.0497364347757505,2.436046511627907,False,True,True
+whisper-small (ours),W22,-0.0681556428189511,2.2958579881656807,False,False,False
+whisper-small (ours),W23,-0.0855597033332906,2.1403508771929824,False,False,False
+whisper-small (ours),W24,-0.0957540331280238,15.5,False,True,True
+whisper-large-v3 (base),W00,-0.1000840550894753,2.471264367816092,False,True,True
+whisper-large-v3 (base),W01,-0.0857351488759938,2.748663101604278,False,True,True
+whisper-large-v3 (base),W02,-0.0967684841015708,3.0290697674418605,False,True,True
+whisper-large-v3 (base),W03,-0.113464984722411,2.7197452229299364,False,True,True
+whisper-large-v3 (base),W04,-0.0780376579538044,2.384105960264901,False,False,False
+whisper-large-v3 (base),W05,-0.0953313186323287,2.144278606965174,False,False,False
+whisper-large-v3 (base),W06,-0.112645767659506,2.687116564417178,False,True,True
+whisper-large-v3 (base),W07,-0.091600663336071,5.288659793814433,False,True,True
+whisper-large-v3 (base),W08,-0.0927460156620552,2.310526315789473,False,False,False
+whisper-large-v3 (base),W09,-0.0958495075770914,2.6548672566371683,False,True,True
+whisper-large-v3 (base),W10,-0.0945763709164121,2.738888888888889,False,True,True
+whisper-large-v3 (base),W11,-0.0931470212570946,2.68,False,True,True
+whisper-large-v3 (base),W12,-0.1147860414847809,2.2752293577981653,False,False,False
+whisper-large-v3 (base),W13,-0.0976920639549816,2.1846153846153844,False,False,False
+whisper-large-v3 (base),W14,-0.1020551347191486,2.3106796116504853,False,False,False
+whisper-large-v3 (base),W15,-0.0885596340051357,2.671641791044776,False,True,True
+whisper-large-v3 (base),W16,-0.1074501535810342,2.2,False,False,False
+whisper-large-v3 (base),W17,-0.093568369604231,2.3097826086956523,False,False,False
+whisper-large-v3 (base),W18,-0.0891677251480565,4.35374149659864,False,True,True
+whisper-large-v3 (base),W19,-0.0805224292214251,2.415730337078652,False,True,True
+whisper-large-v3 (base),W20,-0.0776696635396867,2.543352601156069,False,True,True
+whisper-large-v3 (base),W21,-0.0849808885994678,2.271276595744681,False,False,False
+whisper-large-v3 (base),W22,-0.1015499677070925,2.803680981595092,False,True,True
+whisper-large-v3 (base),W23,-0.0871747066060808,2.7525252525252526,False,True,True
+whisper-large-v3 (base),W24,-0.0940916514010906,2.628140703517588,False,True,True
+"Trelis (large-v3, Hinglish)",W00,-0.102845920125438,1.964705882352941,False,False,False
+"Trelis (large-v3, Hinglish)",W01,-0.0940819633882946,2.120879120879121,False,False,False
+"Trelis (large-v3, Hinglish)",W02,-0.1548947319200397,1.9572192513368984,False,False,False
+"Trelis (large-v3, Hinglish)",W03,-0.1386893038079503,1.8502994011976048,False,False,False
+"Trelis (large-v3, Hinglish)",W04,-0.1013373692992317,1.8478260869565215,False,False,False
+"Trelis (large-v3, Hinglish)",W05,-0.155931082943074,2.063492063492064,False,False,False
+"Trelis (large-v3, Hinglish)",W06,-0.1582616238403163,2.0136054421768708,False,False,False
+"Trelis (large-v3, Hinglish)",W07,-0.1431350997499496,2.28125,False,False,False
+"Trelis (large-v3, Hinglish)",W08,-0.1008238298961043,1.9150326797385624,False,False,False
+"Trelis (large-v3, Hinglish)",W09,-0.0920949667828638,2.0486486486486486,False,False,False
+"Trelis (large-v3, Hinglish)",W10,-0.1881659399785091,2.197530864197531,False,False,False
+"Trelis (large-v3, Hinglish)",W11,-0.1364466867440841,2.0150375939849625,False,False,False
+"Trelis (large-v3, Hinglish)",W12,-0.14678107804908,1.9666666666666663,False,False,False
+"Trelis (large-v3, Hinglish)",W13,-0.1985114553387481,1.7861635220125789,False,False,False
+"Trelis (large-v3, Hinglish)",W14,-0.1311406732904911,1.8155339805825244,False,False,False
+"Trelis (large-v3, Hinglish)",W15,-0.0783741545141547,1.9130434782608696,False,False,False
+"Trelis (large-v3, Hinglish)",W16,-0.1087830752995052,1.779874213836478,False,False,False
+"Trelis (large-v3, Hinglish)",W17,-0.1646121113392749,2.103960396039604,False,False,False
+"Trelis (large-v3, Hinglish)",W18,-0.1061256163814577,2.066326530612245,False,False,False
+"Trelis (large-v3, Hinglish)",W19,-0.1058061083789327,2.1479820627802693,False,False,False
+"Trelis (large-v3, Hinglish)",W20,-0.0935078544046732,1.949748743718593,False,False,False
+"Trelis (large-v3, Hinglish)",W21,-0.106805551735986,2.104265402843602,False,False,False
+"Trelis (large-v3, Hinglish)",W22,-0.1272651230280213,2.0239520958083834,False,False,False
+"Trelis (large-v3, Hinglish)",W23,-0.1075349182208369,2.146198830409357,False,False,False
+"Trelis (large-v3, Hinglish)",W24,-0.1048275687840095,1.9567099567099568,False,False,False

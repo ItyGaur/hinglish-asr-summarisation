@@ -1,0 +1,22 @@
+{
+  "P_prepare": {
+    "done": true,
+    "finished": "2026-12-10 06:55",
+    "inputs": 125
+  },
+  "Q_summaries": {
+    "done": true,
+    "finished": "2026-12-10 08:27",
+    "summaries": 375
+  },
+  "R_judge": {
+    "done": true,
+    "finished": "2026-12-10 09:54",
+    "judge": "groq: openai/gpt-oss-120b",
+    "passes": 1
+  },
+  "S_report": {
+    "done": true,
+    "finished": "2026-12-10 09:56"
+  }
+}
